@@ -35,22 +35,14 @@
   --sky: #d3e4ed;
   --sand: #e8e2d6;
   --sage: #dbe5d8;
-  /* Between cards. */
-  --edge: 0.75rem;
-  --round: 2rem;
-  /* Pages use the full width of the screen. The gutter only keeps text off the glass. */
-  --gutter: clamp(1rem, 2.2vw, 2rem);
-  /* Between sections, inside panels, and between a heading and what it introduces. */
-  --space: clamp(5rem, 8.4vw, 8.5rem);
-  --pad: clamp(2.75rem, 5.4vw, 5.5rem);
-  --lead: clamp(2rem, 3.6vw, 3.5rem);
-  /* The two columns every split section shares. */
-  --columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  --columns-gap: clamp(2rem, 7vw, 7.5rem);
+  --edge: 12px;
+  --round: 32px;
+  --gutter: clamp(20px, 4.4vw, 72px);
+  --space: clamp(88px, 11vw, 168px);
   --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
 
   font-family: 'Hanken Grotesk', system-ui, sans-serif;
-  font-size: 1.125rem;
+  font-size: 18px;
   line-height: 1.5;
   color: var(--ink);
   background: var(--mist);
@@ -66,7 +58,7 @@
     text-wrap: balance;
   }
   h2 {
-    font-size: clamp(2.25rem, 4.1vw, 4rem);
+    font-size: clamp(36px, 4.1vw, 64px);
     letter-spacing: -0.04em;
   }
   a,
@@ -78,13 +70,15 @@
   }
   :focus-visible {
     outline: 2px solid var(--blue);
-    outline-offset: 0.1875rem;
+    outline-offset: 3px;
   }
 }
 .pr > main {
   overflow-x: clip;
 }
 .pr-wrap {
+  max-width: 1720px;
+  margin-inline: auto;
   padding-inline: var(--gutter);
 }
 .pr-section {
@@ -92,26 +86,28 @@
 }
 .pr-panel {
   position: relative;
+  margin-inline: var(--edge);
+  border-radius: var(--round);
   overflow: hidden;
 }
 .pr-heading-row {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: 1.5rem;
+  gap: 24px;
 }
 .pr-actions {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: 24px;
 }
 
 /* Buttons and links */
 .pr .pr-btn {
-  height: 3.25rem;
-  padding-inline: 1.75rem;
+  height: 52px;
+  padding-inline: 28px;
   border-radius: 99px;
-  font-size: 1.0625rem;
+  font-size: 17px;
   font-weight: 500;
   color: #fff;
   background: var(--blue);
@@ -122,9 +118,9 @@
   }
 }
 .pr .pr-btn-small {
-  height: 2.625rem;
-  padding-inline: 1.375rem;
-  font-size: 1rem;
+  height: 42px;
+  padding-inline: 22px;
+  font-size: 16px;
 }
 .pr .pr-btn-light {
   color: var(--ink);
@@ -138,10 +134,10 @@
   white-space: nowrap;
   text-decoration: underline;
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.375rem;
+  text-underline-offset: 6px;
   transition: text-underline-offset 0.25s var(--ease);
   &:hover {
-    text-underline-offset: 0.1875rem;
+    text-underline-offset: 3px;
   }
 }
 
@@ -149,34 +145,34 @@
 .pr-header {
   position: fixed;
   z-index: 40;
-  inset: 0 0 auto;
-  height: 4.125rem;
-  padding-inline: var(--gutter);
+  top: 24px;
+  left: 50%;
+  translate: -50% 0;
+  width: min(1120px, 100% - 48px);
+  height: 62px;
+  padding: 0 10px 0 24px;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  border-radius: 99px;
   background: #fff;
   transition: translate 0.5s var(--ease);
   &.is-tucked:not(:focus-within) {
-    translate: 0 -100%;
+    translate: -50% -110px;
   }
 }
 .pr-logo {
   display: flex;
-  img {
-    width: 1.625rem;
-    height: auto;
-  }
   align-items: center;
-  gap: 0.5625rem;
-  font-size: 1.4375rem;
+  gap: 9px;
+  font-size: 23px;
   font-weight: 600;
   letter-spacing: -0.03em;
 }
 .pr-nav {
   display: flex;
-  gap: 2.125rem;
-  font-size: 1rem;
+  gap: 34px;
+  font-size: 16px;
   font-weight: 500;
   a {
     color: var(--ink-soft);
@@ -191,13 +187,13 @@
   display: none;
 }
 .pr.pr-sheet {
-  padding: 1.75rem 1.75rem 2.25rem;
+  padding: 28px 28px 36px;
   border: 0;
   border-radius: 0 0 var(--round) var(--round);
   nav a {
     display: block;
-    padding-block: 0.5625rem;
-    font-size: 2rem;
+    padding-block: 9px;
+    font-size: 32px;
     font-weight: 500;
     letter-spacing: -0.03em;
     line-height: 1.15;
@@ -215,12 +211,14 @@
   position: sticky;
   top: 0;
   height: 100svh;
-  min-height: 35rem;
+  min-height: 560px;
+  padding: var(--edge);
 }
 .pr-room {
   container-type: size;
   position: relative;
   height: 100%;
+  border-radius: var(--round);
   overflow: hidden;
   background: #c3cdcf;
 }
@@ -254,7 +252,7 @@
 }
 .pr-tagline {
   margin-top: 0.5em;
-  font-size: max(1.35cqw, 1.0625rem);
+  font-size: max(1.35cqw, 17px);
   font-weight: 500;
 }
 .pr-clouds {
@@ -286,18 +284,18 @@
 @keyframes pr-arrive {
   from {
     opacity: 0;
-    translate: 0 -2.5rem;
+    translate: 0 -40px;
   }
 }
 .pr-hero-copy {
   position: absolute;
   inset: 21cqh 0 auto;
-  padding-inline: 1.5rem;
+  padding-inline: 24px;
   text-align: center;
   h1 {
     max-width: 13em;
-    margin: 0 auto 1.875rem;
-    font-size: clamp(2.625rem, min(5.9cqw, 10.4cqh), 7.75rem);
+    margin: 0 auto 30px;
+    font-size: clamp(42px, min(5.9cqw, 10.4cqh), 124px);
     letter-spacing: -0.045em;
     line-height: 1;
   }
@@ -308,7 +306,7 @@
     left: var(--left);
     top: var(--top);
     font-family: Newsreader, serif;
-    font-size: clamp(1.1875rem, 1.75cqw, 1.75rem);
+    font-size: clamp(19px, 1.75cqw, 28px);
     font-style: italic;
     line-height: 1.2;
     color: #3f5e67;
@@ -318,16 +316,17 @@
 
 /* Figures */
 .pr-stats {
-  padding-top: clamp(3rem, 6vw, 5.5rem);
+  padding-top: clamp(48px, 6vw, 88px);
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 2rem var(--edge);
+  grid-template-columns: repeat(4, auto);
+  justify-content: space-between;
+  gap: 32px;
   > div {
     display: flex;
     flex-direction: column-reverse;
   }
   dd {
-    font-size: clamp(2.75rem, 5.4vw, 5.25rem);
+    font-size: clamp(44px, 5.4vw, 84px);
     font-weight: 500;
     letter-spacing: -0.05em;
     line-height: 1;
@@ -335,7 +334,7 @@
     white-space: nowrap;
   }
   dt {
-    margin-top: 0.625rem;
+    margin-top: 10px;
     color: var(--ink-soft);
   }
 }
@@ -343,11 +342,11 @@
 /* Stories */
 .pr-stories {
   margin-top: var(--space);
-  padding: var(--pad) var(--gutter);
+  padding: clamp(28px, 5vw, 80px);
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
   grid-template-rows: auto 1fr;
-  gap: clamp(2rem, 4vw, 3.75rem) clamp(2rem, 6vw, 6.875rem);
+  gap: clamp(32px, 4vw, 60px) clamp(32px, 6vw, 110px);
   color: #fff;
   background: var(--petrol);
 }
@@ -357,13 +356,13 @@
     display: grid;
     grid-template-columns: 1fr auto;
     align-items: center;
-    gap: 1.5rem;
+    gap: 24px;
     border-top: 1px solid rgb(255 255 255 / 0.16);
   }
   button {
-    padding-block: 1.3125rem;
+    padding-block: 21px;
     font-family: Newsreader, serif;
-    font-size: clamp(1.3125rem, 1.75vw, 1.6875rem);
+    font-size: clamp(21px, 1.75vw, 27px);
     font-style: italic;
     line-height: 1.25;
     text-align: left;
@@ -376,7 +375,7 @@
   }
   .pr-link {
     white-space: nowrap;
-    font-size: 1rem;
+    font-size: 16px;
     opacity: 0;
     transition: opacity 0.3s;
     &:focus-visible {
@@ -395,12 +394,12 @@
 .pr-deck {
   grid-area: 1 / 2 / span 2;
   position: relative;
-  width: min(100%, 32.5rem);
+  width: min(100%, 520px);
   margin-inline: auto;
   li {
     width: 66%;
     aspect-ratio: 9 / 16;
-    border-radius: 1.5rem;
+    border-radius: 24px;
     overflow: hidden;
     background: #0d2f36;
     transform-origin: 100% 50%;
@@ -456,11 +455,11 @@
     cursor: pointer;
     border-radius: inherit;
     outline-color: #fff;
-    outline-offset: -0.25rem;
+    outline-offset: -4px;
     span {
-      width: 4.5rem;
-      height: 4.5rem;
-      padding-left: 0.25rem;
+      width: 72px;
+      height: 72px;
+      padding-left: 4px;
       display: grid;
       place-items: center;
       border-radius: 50%;
@@ -479,17 +478,17 @@
 
 /* Buddies */
 .pr-register {
-  --row: 4.5rem;
-  --entry: 14.625rem;
-  --photo: clamp(14.375rem, 21vw, 19.375rem);
-  margin-top: var(--lead);
+  --row: 72px;
+  --entry: 234px;
+  --photo: clamp(230px, 21vw, 310px);
+  margin-top: clamp(32px, 4vw, 56px);
   border-bottom: 1px solid var(--line);
   > li {
     position: relative;
     display: grid;
     grid-template-columns: 1fr auto;
     align-items: center;
-    padding-inline: 4.25rem 0;
+    padding-inline: 84px 24px;
     border-top: 1px solid var(--line);
     transition:
       padding 0.5s var(--ease),
@@ -498,20 +497,19 @@
       border-radius 0.35s;
     > img {
       position: absolute;
-      top: 0.75rem;
-      left: 0;
-      width: 3rem;
-      height: 3rem;
+      top: 12px;
+      left: 12px;
+      width: 48px;
+      height: 48px;
       object-fit: cover;
       object-position: 50% 20%;
-      border-radius: 0.875rem;
+      border-radius: 14px;
       transition:
-        left 0.5s var(--ease),
         width 0.5s var(--ease),
         height 0.5s var(--ease);
     }
     h3 {
-      font-size: 1.6875rem;
+      font-size: 27px;
       button {
         height: var(--row);
         text-align: left;
@@ -527,18 +525,17 @@
     }
   }
   > .is-open {
-    padding-inline: calc(var(--photo) + 2.75rem) 2rem;
+    padding-inline: calc(var(--photo) + 44px) 32px;
     color: #fff;
     background: var(--blue);
     border-color: transparent;
-    border-radius: 1.5rem;
+    border-radius: 24px;
     & + li {
       border-color: transparent;
     }
     > img {
-      left: 0.75rem;
       width: var(--photo);
-      height: calc(var(--row) + var(--entry) - 1.5rem);
+      height: calc(var(--row) + var(--entry) - 24px);
     }
     .pr-role {
       color: #fff;
@@ -550,17 +547,17 @@
 }
 .pr-role {
   display: flex;
-  gap: 1.375rem;
+  gap: 22px;
   color: var(--ink-soft);
 }
 .pr-live {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 8px;
   &::before {
     content: '';
-    width: 0.5rem;
-    height: 0.5rem;
+    width: 8px;
+    height: 8px;
     border-radius: 50%;
     background: #3f8f57;
   }
@@ -583,14 +580,14 @@
   }
   > div {
     height: var(--entry);
-    padding-bottom: 1.75rem;
+    padding-bottom: 28px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
   }
   p {
     max-width: 78ch;
-    font-size: 1.0625rem;
+    font-size: 17px;
     line-height: 1.5;
   }
 }
@@ -604,36 +601,36 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1.75rem 2.75rem;
+  gap: 28px 44px;
   li {
     display: flex;
     align-items: center;
-    gap: 0.75rem;
-    font-size: 1.25rem;
+    gap: 12px;
+    font-size: 20px;
     font-weight: 600;
     letter-spacing: -0.02em;
     white-space: nowrap;
   }
   small {
-    font-size: 0.9375rem;
+    font-size: 15px;
     font-weight: 700;
     letter-spacing: 0;
     color: var(--blue);
   }
   img {
-    height: 2.75rem;
+    height: 44px;
     width: auto;
     mix-blend-mode: multiply;
   }
   img[alt='DPIIT'] {
-    height: 2.125rem;
+    height: 34px;
   }
 }
 .pr-media {
-  margin-top: var(--space);
+  margin-top: clamp(64px, 7vw, 110px);
   display: grid;
-  grid-template-columns: var(--columns);
-  gap: 2.5rem var(--columns-gap);
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 40px clamp(32px, 7vw, 120px);
   li {
     border-top: 1px solid var(--line);
     &:last-child {
@@ -643,11 +640,11 @@
   a {
     display: grid;
     grid-template-columns: 1fr auto;
-    gap: 0.375rem 2rem;
-    padding-block: 1.75rem;
+    gap: 6px 32px;
+    padding-block: 28px;
   }
   b {
-    font-size: 1.6875rem;
+    font-size: 27px;
     font-weight: 500;
     letter-spacing: -0.03em;
     line-height: 1.15;
@@ -660,10 +657,10 @@
   em {
     grid-area: 1 / 2 / span 2;
     align-self: center;
-    padding: 0.5625rem 1.125rem;
+    padding: 9px 18px;
     border-radius: 99px;
     font-style: normal;
-    font-size: 1rem;
+    font-size: 16px;
     font-weight: 500;
     background: #fff;
     transition:
@@ -679,39 +676,39 @@
 /* Services */
 .pr-services-head {
   display: grid;
-  grid-template-columns: var(--columns);
-  gap: 2rem var(--columns-gap);
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 32px clamp(32px, 7vw, 120px);
 }
 .pr-statement {
-  font-size: clamp(1.5rem, 2.35vw, 2.3125rem);
+  font-size: clamp(24px, 2.35vw, 37px);
   font-weight: 500;
   letter-spacing: -0.028em;
   line-height: 1.25;
 }
 .pr-services {
-  margin-top: var(--lead);
+  margin-top: clamp(48px, 6vw, 88px);
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: 1.16fr 1fr 1fr;
   gap: var(--edge);
 }
 .pr-service {
   display: flex;
   flex-direction: column;
-  padding: clamp(1.5rem, 2.3vw, 2.25rem);
+  padding: clamp(24px, 2.3vw, 36px);
   border-radius: var(--round);
   overflow: hidden;
   h3 {
     margin-top: auto;
-    font-size: clamp(1.75rem, 2.5vw, 2.5rem);
+    font-size: clamp(28px, 2.5vw, 40px);
   }
   > p {
-    margin-top: 0.875rem;
+    margin-top: 14px;
     max-width: 34ch;
   }
   blockquote {
-    margin-top: 0.875rem;
+    margin-top: 14px;
     font-family: Newsreader, serif;
-    font-size: 1.375rem;
+    font-size: 22px;
     font-style: italic;
   }
   &.is-buddy {
@@ -726,19 +723,19 @@
   }
 }
 .pr-service-foot {
-  margin-top: 1.875rem;
+  margin-top: 30px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 1rem;
+  gap: 16px;
   span {
-    font-size: 1rem;
+    font-size: 16px;
   }
 }
 .pr-sculpture {
   flex-shrink: 0;
   align-self: center;
-  width: min(124%, 31.25rem);
+  width: min(124%, 500px);
   aspect-ratio: 1;
   margin: -13% -12% -4%;
   overflow: hidden;
@@ -752,18 +749,18 @@
 
 /* Benefits: the folders */
 .pr-folders {
-  --tab: 3.625rem;
-  --body: clamp(16.875rem, 100svh - 30rem, 26.25rem);
-  margin-top: var(--lead);
+  --tab: 58px;
+  --body: clamp(270px, 100svh - 480px, 420px);
+  margin-top: clamp(32px, 4vw, 56px);
   /* Room for the finished stack to rest a moment before it scrolls away. */
   &::after {
     content: '';
     display: block;
-    height: 7.5rem;
+    height: 120px;
   }
   > li {
     position: sticky;
-    top: calc(1.5rem + var(--index) * var(--tab));
+    top: calc(24px + var(--index) * var(--tab));
     /* Keeps the whole file together until the last folder is in. */
     margin-bottom: calc((var(--count) - 1 - var(--index)) * var(--tab));
     > h3 {
@@ -774,9 +771,9 @@
       max-width: 100%;
       height: var(--tab);
       margin-left: calc(var(--index) * 5.5%);
-      padding: 0.25rem 2.125rem 0 1.875rem;
-      border-radius: 1.25rem 1.25rem 0 0;
-      font-size: 1.375rem;
+      padding: 4px 34px 0 30px;
+      border-radius: 20px 20px 0 0;
+      font-size: 22px;
       letter-spacing: -0.02em;
       background: var(--paper);
       &::before,
@@ -784,9 +781,9 @@
         content: '';
         position: absolute;
         bottom: 0;
-        width: 1.25rem;
-        height: 1.25rem;
-        background: radial-gradient(circle at 0 0, transparent 1.2188rem, var(--paper) 1.25rem);
+        width: 20px;
+        height: 20px;
+        background: radial-gradient(circle at 0 0, transparent 19.5px, var(--paper) 20px);
       }
       &::before {
         right: 100%;
@@ -800,12 +797,12 @@
       display: none;
     }
     > div {
-      height: calc(var(--body) + 1.5rem);
-      padding: 0 clamp(1.5rem, 3.4vw, 3.5rem);
+      height: calc(var(--body) + 24px);
+      padding: 0 clamp(24px, 3.4vw, 56px);
       display: grid;
       grid-template-columns: 1fr auto;
       align-items: center;
-      gap: 2rem;
+      gap: 32px;
       border-radius: var(--round);
       overflow: hidden;
       background: var(--paper);
@@ -815,9 +812,9 @@
     }
     ul {
       display: grid;
-      gap: 1rem;
+      gap: 16px;
       max-width: 30ch;
-      font-size: clamp(1.375rem, 2.2vw, 2.125rem);
+      font-size: clamp(22px, 2.2vw, 34px);
       font-weight: 500;
       letter-spacing: -0.028em;
       line-height: 1.18;
@@ -851,9 +848,8 @@
 
 /* Reviews */
 .pr-moon {
-  margin-top: var(--space);
+  margin-top: calc(var(--space) - 80px);
   background: #124048;
-  max-height: 100svh;
 }
 .pr-moon-scene {
   position: relative;
@@ -875,15 +871,15 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1.25rem;
+  gap: 20px;
   border-radius: 50%;
   overflow: hidden;
   text-align: center;
   h2 {
     position: relative;
     max-width: 11em;
-    margin-bottom: 0.5rem;
-    font-size: clamp(1.625rem, 3.1vw, 3.25rem);
+    margin-bottom: 8px;
+    font-size: clamp(26px, 3.1vw, 52px);
     letter-spacing: -0.035em;
   }
   > a {
@@ -898,36 +894,31 @@
   }
 }
 .pr-reviews {
-  padding-top: var(--lead);
+  padding-top: clamp(72px, 8vw, 120px);
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
   gap: var(--edge);
-  /* The cards of a column share its height, so all columns start and end on the same line. */
   ul {
-    display: flex;
-    flex-direction: column;
+    display: grid;
     gap: var(--edge);
   }
   li {
-    flex: 1 1 auto;
-    display: flex;
-    flex-direction: column;
-    padding: 1.625rem;
-    border-radius: 1.5rem;
+    padding: 26px;
+    border-radius: 24px;
     background: #fff;
   }
   p {
-    margin-block: 0.875rem 1.5rem;
-    font-size: 1.125rem;
+    margin-block: 14px 24px;
+    font-size: 18px;
     line-height: 1.42;
   }
   footer {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    gap: 2px 0.75rem;
-    margin-top: auto;
-    font-size: 0.9375rem;
+    gap: 2px 12px;
+    font-size: 15px;
   }
   b {
     font-weight: 600;
@@ -937,10 +928,10 @@
   }
   .stars {
     display: flex;
-    gap: 0.1875rem;
+    gap: 3px;
   }
   .stars svg {
-    width: 1.0625rem;
+    width: 17px;
     fill: var(--blue);
     &.is-empty {
       fill: #ccd8dc;
@@ -951,32 +942,32 @@
 /* App */
 .pr-app {
   margin-top: var(--space);
-  height: clamp(35rem, 50vw, 61.25rem);
-  padding: var(--pad) var(--gutter) 0;
+  height: clamp(560px, 50vw, 980px);
   background: linear-gradient(#83b9dd, #cfe3ee 58%, #f3ece2);
 }
 .pr-app-copy {
   position: relative;
   z-index: 2;
   width: 46%;
+  padding: clamp(32px, 5vw, 84px) 0 0 clamp(28px, 5vw, 84px);
   h2 + p {
-    margin-top: 1.125rem;
-    font-size: 1.3125rem;
+    margin-top: 18px;
+    font-size: 21px;
   }
   .pr-app-closing {
-    margin-top: 1.375rem;
+    margin-top: 22px;
     font-weight: 500;
   }
 }
 .pr-stores {
-  margin-top: 1.875rem;
+  margin-top: 30px;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.625rem;
+  gap: 10px;
   a {
-    padding: 0.6875rem 1.5rem 0.75rem;
-    border-radius: 1.125rem;
-    font-size: 1.25rem;
+    padding: 11px 24px 12px;
+    border-radius: 18px;
+    font-size: 20px;
     font-weight: 500;
     letter-spacing: -0.02em;
     line-height: 1.15;
@@ -989,7 +980,7 @@
   }
   small {
     display: block;
-    font-size: 0.875rem;
+    font-size: 14px;
     font-weight: 400;
     letter-spacing: 0;
   }
@@ -1031,25 +1022,25 @@
 /* Contact */
 .pr-contact {
   display: grid;
-  grid-template-columns: var(--columns);
-  gap: 3rem var(--columns-gap);
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 48px clamp(32px, 7vw, 120px);
   h3 {
-    margin-top: 2.5rem;
-    font-size: 1.5rem;
+    margin-top: 40px;
+    font-size: 24px;
   }
 }
 .pr-ways {
-  margin-top: 1.375rem;
+  margin-top: 22px;
   li {
-    padding-block: 1.375rem;
+    padding-block: 22px;
     border-top: 1px solid var(--line);
   }
   h4 {
-    font-size: 1.25rem;
+    font-size: 20px;
     letter-spacing: -0.02em;
   }
   p {
-    margin-block: 0.5rem 0.625rem;
+    margin-block: 8px 10px;
     max-width: 44ch;
     color: var(--ink-soft);
   }
@@ -1058,8 +1049,8 @@
   align-self: start;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1.25rem 1rem;
-  padding: clamp(1.375rem, 3vw, 2.75rem);
+  gap: 20px 16px;
+  padding: clamp(22px, 3vw, 44px);
   border-radius: var(--round);
   background: #fff;
 }
@@ -1071,12 +1062,12 @@
     grid-column: 1 / -1;
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 0.5rem;
+    gap: 8px;
+    margin-bottom: 8px;
     label {
-      padding: 0.6875rem 1.125rem;
+      padding: 11px 18px;
       border-radius: 99px;
-      font-size: 1rem;
+      font-size: 16px;
       font-weight: 500;
       line-height: 1.2;
       white-space: nowrap;
@@ -1092,21 +1083,21 @@
     }
     :focus-visible ~ label {
       outline: 2px solid var(--blue);
-      outline-offset: 0.1875rem;
+      outline-offset: 3px;
     }
   }
   .pr-field label {
-    margin-bottom: 0.5rem;
-    font-size: 1rem;
+    margin-bottom: 8px;
+    font-size: 16px;
     font-weight: 500;
   }
   .pr-field input,
   .pr-field textarea {
-    height: 3.375rem;
-    padding: 0.75rem 1.125rem;
+    height: 54px;
+    padding: 12px 18px;
     border: 1px solid transparent;
-    border-radius: 1rem;
-    font-size: 1.0625rem;
+    border-radius: 16px;
+    font-size: 17px;
     background: var(--mist);
     box-shadow: none;
     &::placeholder {
@@ -1119,18 +1110,18 @@
   }
   .pr-field textarea {
     height: auto;
-    min-height: 7.75rem;
+    min-height: 124px;
   }
   .pr-input {
     position: relative;
     > span {
       position: absolute;
-      left: 1.125rem;
+      left: 18px;
       top: 50%;
       translate: 0 -50%;
       color: var(--ink-soft);
       & + input {
-        padding-left: 3.75rem;
+        padding-left: 60px;
       }
     }
   }
@@ -1138,14 +1129,13 @@
 
 /* Footer */
 .pr-footer {
-  margin-top: var(--space);
-  /* The last line stays clear of the WhatsApp button. */
-  padding: var(--pad) var(--gutter) 5.75rem;
+  margin-block: var(--space) var(--edge);
+  padding: clamp(28px, 5vw, 80px) clamp(24px, 5vw, 80px) 32px;
   color: #fff;
   background: var(--petrol);
   h3 {
-    margin-bottom: 0.875rem;
-    font-size: 1.125rem;
+    margin-bottom: 14px;
+    font-size: 18px;
     letter-spacing: -0.01em;
   }
   a:focus-visible {
@@ -1154,19 +1144,19 @@
 }
 .pr-newsletter {
   display: grid;
-  grid-template-columns: var(--columns);
-  align-items: start;
-  gap: 2rem var(--columns-gap);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 32px clamp(32px, 7vw, 120px);
   > p {
     max-width: 17em;
-    font-size: clamp(1.75rem, 2.9vw, 2.875rem);
+    font-size: clamp(28px, 2.9vw, 46px);
     font-weight: 500;
     letter-spacing: -0.035em;
     line-height: 1.1;
   }
   form > div {
-    margin-block: 0.625rem 0.875rem;
-    padding: 0.375rem;
+    margin-block: 10px 14px;
+    padding: 6px;
     display: flex;
     border-radius: 99px;
     background: rgb(255 255 255 / 0.12);
@@ -1175,13 +1165,13 @@
     }
   }
   label {
-    font-size: 1rem;
+    font-size: 16px;
   }
   input {
-    height: 3.25rem;
-    padding-inline: 1.375rem;
+    height: 52px;
+    padding-inline: 22px;
     border: 0;
-    font-size: 1.0625rem;
+    font-size: 17px;
     background: none;
     box-shadow: none;
     &::placeholder {
@@ -1193,21 +1183,21 @@
     }
   }
   small {
-    font-size: 0.9375rem;
+    font-size: 15px;
     color: #b9cdd1;
   }
 }
 .pr-footer-links {
-  margin-top: clamp(3rem, 6vw, 5.5rem);
+  margin-top: clamp(48px, 6vw, 88px);
   display: grid;
   grid-template-columns: repeat(5, auto);
   justify-content: space-between;
-  gap: 2.5rem 1.75rem;
+  gap: 40px 28px;
   nav a {
     display: block;
     width: fit-content;
-    padding-block: 0.3125rem;
-    font-size: 1rem;
+    padding-block: 5px;
+    font-size: 16px;
     line-height: 1.35;
     color: #c5d6d9;
     transition: color 0.2s;
@@ -1227,15 +1217,15 @@
     }
   }
   p {
-    margin-top: 1rem;
-    font-size: 1rem;
+    margin-top: 16px;
+    font-size: 16px;
   }
 }
 .pr-footer-brand {
   display: block;
-  margin: clamp(1.5rem, 4vw, 4rem) 0 clamp(0.5rem, 1.4vw, 1.5rem) -0.05em;
+  margin: clamp(24px, 4vw, 64px) 0 clamp(8px, 1.4vw, 24px) -0.05em;
   width: fit-content;
-  font-size: clamp(6.875rem, 27vw, 28.75rem);
+  font-size: clamp(110px, 27vw, 460px);
   font-weight: 600;
   letter-spacing: -0.065em;
   line-height: 0.95;
@@ -1249,13 +1239,13 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 0.875rem 2rem;
-  font-size: 0.9375rem;
+  gap: 14px 32px;
+  font-size: 15px;
   color: #c5d6d9;
   > div {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.375rem 1.375rem;
+    gap: 6px 22px;
   }
   a:hover {
     color: #fff;
@@ -1266,21 +1256,21 @@
 .pr-whatsapp {
   position: fixed;
   z-index: 30;
-  right: 1rem;
-  bottom: 1rem;
+  right: 24px;
+  bottom: 24px;
   display: flex;
   align-items: center;
-  padding: 0.4375rem;
+  padding: 7px;
   border-radius: 99px;
   background: #fff;
-  box-shadow: 0 0.375rem 1.5rem rgb(18 51 59 / 0.16);
+  box-shadow: 0 6px 24px rgb(18 51 59 / 0.16);
   i {
-    width: 2.875rem;
-    height: 2.875rem;
+    width: 46px;
+    height: 46px;
     display: grid;
     place-items: center;
     border-radius: 50%;
-    font-size: 1.4375rem;
+    font-size: 23px;
     color: #fff;
     background: #14803c;
   }
@@ -1288,7 +1278,7 @@
 .pr-whatsapp-text {
   display: grid;
   grid-template-columns: 1fr;
-  font-size: 1rem;
+  font-size: 16px;
   font-weight: 500;
   line-height: 1.2;
   white-space: nowrap;
@@ -1297,11 +1287,11 @@
     opacity 0.25s;
   > span {
     overflow: hidden;
-    padding-inline: 1rem 0.875rem;
+    padding-inline: 16px 14px;
   }
   small {
     display: block;
-    font-size: 0.8125rem;
+    font-size: 13px;
     font-weight: 400;
     color: var(--ink-soft);
   }
@@ -1314,35 +1304,7 @@
   }
 }
 
-/* Picture, title, text, quote and button of the three services each share a line. */
-@media (min-width: 1101px) {
-  .pr-services {
-    grid-template-rows: repeat(5, auto);
-    row-gap: 0;
-  }
-  .pr-service {
-    display: grid;
-    grid-row: span 5;
-    grid-template-rows: subgrid;
-    h3 {
-      align-self: end;
-    }
-  }
-  .pr-sculpture {
-    justify-self: center;
-  }
-}
-
 @media (max-width: 1100px) {
-  .pr-folders > li {
-    > div {
-      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-    }
-    img {
-      width: 100%;
-      height: auto;
-    }
-  }
   .pr-stories {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   }
@@ -1356,7 +1318,7 @@
         opacity 0.3s;
     }
     &.is-active .pr-link {
-      height: 2.625rem;
+      height: 42px;
     }
   }
   .pr-services {
@@ -1364,8 +1326,8 @@
   }
   .pr-service {
     display: grid;
-    grid-template-columns: 1fr minmax(0, 21.25rem);
-    column-gap: 2rem;
+    grid-template-columns: 1fr minmax(0, 340px);
+    column-gap: 32px;
     > :not(.pr-sculpture) {
       grid-column: 1;
     }
@@ -1389,7 +1351,10 @@
 
 @media (max-width: 900px) {
   .pr-header {
-    height: 3.75rem;
+    top: 20px;
+    width: calc(100% - 40px);
+    height: 58px;
+    padding: 0 8px 0 20px;
   }
   .pr-nav {
     display: none;
@@ -1400,36 +1365,37 @@
   .pr-menu-button {
     display: grid;
     place-items: center;
-    width: 2.75rem;
-    height: 2.75rem;
-    margin-left: 0.25rem;
+    width: 44px;
+    height: 44px;
+    margin-left: 4px;
   }
   .pr-register {
-    --row: 5.25rem;
-    --photo: 3.75rem;
+    --row: 84px;
+    --photo: 60px;
     > li {
       grid-template-columns: 1fr;
-      padding-inline: 4.75rem 0;
+      &,
       &.is-open {
-        padding-inline: 5.5rem 1rem;
+        padding-inline: 88px 16px;
       }
       > img,
       &.is-open > img {
-        top: 0.75rem;
-        width: 3.75rem;
-        height: 3.75rem;
+        top: 12px;
+        left: 12px;
+        width: 60px;
+        height: 60px;
       }
       h3 {
-        font-size: 1.4375rem;
+        font-size: 23px;
         button {
-          height: 3.125rem;
-          padding-top: 0.625rem;
+          height: 50px;
+          padding-top: 10px;
         }
       }
       .pr-role {
-        height: 2.125rem;
-        gap: 0.875rem;
-        font-size: 1rem;
+        height: 34px;
+        gap: 14px;
+        font-size: 16px;
       }
     }
   }
@@ -1437,7 +1403,7 @@
     display: grid;
     grid-template-rows: 0fr;
     height: auto;
-    margin-left: -4.5rem;
+    margin-left: -72px;
     transition:
       grid-template-rows 0.5s var(--ease),
       opacity 0.3s,
@@ -1454,10 +1420,10 @@
       display: block;
     }
     p {
-      padding-top: 0.5rem;
+      padding-top: 8px;
     }
     .pr-actions {
-      padding-block: 1.25rem 1.375rem;
+      padding-block: 20px 22px;
     }
   }
   .pr-media,
@@ -1471,6 +1437,7 @@
   }
   .pr-app-copy {
     width: auto;
+    padding-right: 28px;
   }
   .pr-phones {
     inset: auto -7% 0;
@@ -1500,18 +1467,18 @@
 
 @media (max-width: 767px) {
   .pr {
-    --edge: 0.5rem;
-    --round: 1.625rem;
-    font-size: 1.0625rem;
+    --edge: 8px;
+    --round: 26px;
+    font-size: 17px;
   }
   .pr-hero-copy h1 {
-    margin-bottom: 1.5rem;
+    margin-bottom: 24px;
   }
   .pr-stats {
     grid-template-columns: 1fr 1fr;
-    gap: 2.125rem 1.25rem;
+    gap: 34px 20px;
     dd {
-      font-size: 3.125rem;
+      font-size: 50px;
     }
   }
   .pr-stories {
@@ -1528,24 +1495,24 @@
   }
   .pr-recognition {
     justify-content: flex-start;
-    gap: 1.5rem 2rem;
+    gap: 24px 32px;
     li {
-      font-size: 1.125rem;
+      font-size: 18px;
     }
     img {
-      height: 2.375rem;
+      height: 38px;
     }
     img[alt='DPIIT'] {
-      height: 1.75rem;
+      height: 28px;
     }
   }
   .pr-media a {
     grid-template-columns: 1fr;
-    padding-block: 1.5rem;
+    padding-block: 24px;
     em {
       grid-area: auto;
       justify-self: start;
-      margin-top: 0.625rem;
+      margin-top: 10px;
     }
   }
   .pr-service {
@@ -1555,19 +1522,19 @@
     }
   }
   .pr-sculpture {
-    width: min(100%, 20.625rem);
-    margin: -1.625rem 0 -0.875rem;
+    width: min(100%, 330px);
+    margin: -26px 0 -14px;
   }
   .pr-folders > li {
-    top: calc(1rem + var(--index) * 0.625rem);
-    margin-bottom: calc((var(--count) - 1 - var(--index)) * 0.625rem);
+    top: calc(16px + var(--index) * 10px);
+    margin-bottom: calc((var(--count) - 1 - var(--index)) * 10px);
     > h3 {
       width: auto;
       height: auto;
       margin: 0;
-      padding: 1.625rem 1.5rem 0;
+      padding: 26px 24px 0;
       border-radius: var(--round) var(--round) 0 0;
-      font-size: 1.6875rem;
+      font-size: 27px;
       line-height: 1.08;
       letter-spacing: -0.03em;
       &::before,
@@ -1578,21 +1545,21 @@
     > div,
     &:first-child > div {
       height: auto;
-      padding: 0.875rem 1.5rem 0.5rem;
+      padding: 14px 24px 8px;
       grid-template-columns: 1fr;
       gap: 0;
       border-radius: 0 0 var(--round) var(--round);
     }
     ul {
-      gap: 0.375rem;
+      gap: 6px;
       max-width: none;
-      font-size: 1.125rem;
+      font-size: 18px;
       font-weight: 400;
       letter-spacing: 0;
       line-height: 1.4;
     }
     img {
-      width: min(100%, 18.75rem);
+      width: min(100%, 300px);
       height: auto;
       margin-inline: auto;
     }
@@ -1603,10 +1570,10 @@
     margin-left: calc(50% - 118vw);
   }
   .pr-moon-window {
-    gap: 0.875rem;
+    gap: 14px;
     h2 {
-      font-size: clamp(1.5625rem, 7vw, 2.5rem);
-      margin-bottom: 0.25rem;
+      font-size: clamp(25px, 7vw, 40px);
+      margin-bottom: 4px;
     }
   }
   .pr-reviews {
@@ -1636,12 +1603,19 @@
       flex-direction: row;
     }
   }
+  .pr-footer-end {
+    padding-bottom: 72px;
+  }
+  .pr-whatsapp {
+    right: 16px;
+    bottom: 16px;
+  }
 }
 
 /* Laptops with little height: slimmer tabs so the finished stack of folders still fits. */
 @media (max-height: 760px) and (min-width: 768px) {
   .pr-folders {
-    --tab: 2.875rem;
+    --tab: 46px;
   }
 }
 
@@ -1659,12 +1633,12 @@
     font-size: 17cqw;
   }
   .pr-tagline {
-    font-size: max(3cqw, 1.125rem);
+    font-size: max(3cqw, 18px);
   }
   .pr-hero-copy {
     inset: 17cqh 0 auto;
     h1 {
-      font-size: clamp(2.625rem, min(11.6cqw, 6.4cqh), 5.75rem);
+      font-size: clamp(42px, min(11.6cqw, 6.4cqh), 92px);
     }
   }
   .pr-cloud-left {
@@ -1685,7 +1659,7 @@
   .pr-thoughts li {
     left: var(--phone-left);
     top: var(--phone-top);
-    font-size: clamp(1.25rem, 5.2cqw, 2.125rem);
+    font-size: clamp(20px, 5.2cqw, 34px);
   }
 }
 

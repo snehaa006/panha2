@@ -21,7 +21,7 @@ export default function Guide({ copy, sculptures }: GuideProps) {
           <h2>{guide.title}</h2>
           <div>
             <p className="pr-guide-badge">
-              <BadgeCheck size="1.3125rem" strokeWidth={1.9} />
+              <BadgeCheck size={21} strokeWidth={1.9} />
               {guide.badge}
             </p>
             <p>{guide.text}</p>

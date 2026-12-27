@@ -10,7 +10,7 @@ interface SearchFieldProps {
 export default function SearchField({ value, onChange, label }: SearchFieldProps) {
   return (
     <div className="search-field">
-      <Search size="1.25rem" />
+      <Search size={20} />
       <Input
         type="text"
         role="searchbox"
@@ -21,7 +21,7 @@ export default function SearchField({ value, onChange, label }: SearchFieldProps
       />
       {value && (
         <button type="button" aria-label="Clear search" onClick={() => onChange('')}>
-          <X size="1.125rem" />
+          <X size={18} />
         </button>
       )}
     </div>

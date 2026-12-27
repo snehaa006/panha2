@@ -5,18 +5,6 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* Sizes are set in rem. Up to a 1440px wide screen that is the usual 16px; beyond, everything grows with the
-   screen, held back a little where the window is wide but low. */
-html {
-  font-size: clamp(100%, min(1.1112vw, 2.12svh), 250%);
-}
-/* Laptops with a low window: everything tightens a little, so an opening still fits. */
-@media (min-width: 1081px) and (max-height: 800px) {
-  html {
-    font-size: clamp(85%, 2.05svh, 100%);
-  }
-}
-
 /* ---------- Gopher typeface ---------- */
 @font-face {
   font-family: Gopher;

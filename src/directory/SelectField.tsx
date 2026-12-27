@@ -18,7 +18,7 @@ export default function SelectField({ label, options, value, onChange }: SelectF
           </option>
         ))}
       </select>
-      <ChevronDown size="1rem" />
+      <ChevronDown size={16} />
     </label>
   )
 }
