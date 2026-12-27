@@ -1,0 +1,402 @@
+{
+  "/": {
+    "title": "Panha – India's Fastest Peer-Support Network | One Call Away",
+    "description": "We're just one call away. Panha is India's fastest peer-support network connecting you to a caring Buddy in a minute & qualified counsellors online."
+  },
+  "/about": {
+    "title": "About Panha | India's Fastest Growing Peer-Support Mental Health Network | Panha",
+    "description": "PANHA is India's fastest peer-support network where you get a caring Buddy within minutes. 100% Anonymous. 100% Confidential. 100% Judgement-free."
+  },
+  "/about/facts": {
+    "title": "Panha Fact Sheet & Platform Overview | Panha",
+    "description": "Verified platform facts about Panha (PANHACARE EMOTIONAL PRIVATE LIMITED): peer support, qualified counselling, HQ, recognitions, and app links."
+  },
+  "/contact-us": {
+    "title": "Contact Us | Panha",
+    "description": "Contact Panha for peer support help, corporate wellness partnerships, campus programs, or careers. Email support@panhacare.com or reach out online."
+  },
+  "/faq": {
+    "title": "Frequently Asked Questions | Panha",
+    "description": "Got questions about Panha? Find answers about our Buddy program, professional counselling, pricing, privacy, and how we support your emotional well-being."
+  },
+  "/buddies": {
+    "title": "Find Your Buddy | Panha",
+    "description": "One Call Away — You're Not Alone. Find your trained Panha Buddy and connect in under a minute for 100% anonymous, judgement-free peer support."
+  },
+  "/therapist": {
+    "title": "Online Counselling & Verified Psychologists in India | Panha",
+    "description": "Book confidential 1-on-1 online counselling with verified clinical & counselling psychologists in India on Panha. Chat, audio, or video therapy starting from ₹1,000."
+  },
+  "/blog": {
+    "title": "Honest Answers to Real Therapy Questions in India | Panha Blog | Panha",
+    "description": "Real, no-fluff answers to the questions Indians ask on Reddit about therapy costs, RCI psychologists vs counsellors, privacy at home, Hindi sessions, and choosing your first therapist."
+  },
+  "/team": {
+    "title": "Our Team | Panha",
+    "description": "Meet the Panha team and dedicated Buddy community working to make empathetic emotional support and mental healthcare accessible across India."
+  },
+  "/achievements": {
+    "title": "Achievements & Recognition | Panha",
+    "description": "Explore Panha's milestones, media features, Delhi Police mental health initiatives, and recognition as a Top 10 mental health startup on LinkedIn."
+  },
+  "/videos": {
+    "title": "Community Stories & Mental Health Videos | Panha",
+    "description": "Watch real community reels and stories from Panha on peer support, relationships, student stress, and prioritizing mental health in India."
+  },
+  "/business-offerings": {
+    "title": "Business Offerings | Panhacare | Panha",
+    "description": "Empower your workforce or campus with comprehensive mental wellness solutions. Boost productivity and reduce burnout with Panhacare."
+  },
+  "/for-organizations": {
+    "title": "For Organizations | Panha — AI + Human Mental Wellness Platform | Panha",
+    "description": "Mental wellness solutions for corporates, colleges, coaching institutes, schools, NGOs, and government bodies across India."
+  },
+  "/for-organizations/schools": {
+    "title": "School Mental Wellness | Child-Safe Emotional Support | Panha | Panha",
+    "description": "Child-safe emotional wellness for K-12 schools: anonymous student support, teacher training, bullying prevention, and parent guidance."
+  },
+  "/for-organizations/colleges": {
+    "title": "Campus Mental Wellness for Colleges & Universities | Panha | Panha",
+    "description": "Anonymous student mental health support, campus buddy program, UGC-compliant counsellor access, and analytics for Indian colleges."
+  },
+  "/for-organizations/corporates": {
+    "title": "Corporate Mental Wellness | Panha for Enterprises — EAP, Therapy & Analytics | Panha",
+    "description": "Corporate mental wellness platform in India: anonymous EAP, 24x7 emotional support, burnout prevention, and HR wellbeing analytics."
+  },
+  "/for-organizations/ngos": {
+    "title": "NGO Mental Wellness Partnership | Community Support | Panha | Panha",
+    "description": "Bring mental wellness to the communities you serve with volunteer support, trauma counselling, awareness campaigns, and impact reports."
+  },
+  "/for-organizations/partners": {
+    "title": "Partner With Panha | Referral, Technology & Clinical Partnerships | Panha",
+    "description": "Join Panha's partner ecosystem: referral partners, HR tech API integrations, and verified clinical psychology professionals."
+  },
+  "/for-organizations/coaching": {
+    "title": "Coaching Institute Mental Wellness | Government Compliant | Panha | Panha",
+    "description": "Help your coaching institute meet NCPCR mental health mandates with an anonymous helpline, counsellors, QR posters, and audit docs."
+  },
+  "/for-organizations/government": {
+    "title": "Government Mental Health Programs | Panha for Public Sector | Panha",
+    "description": "Scalable, anonymous mental wellness platform for citizens and state administrations. Aligned with NMHP guidelines and DPDP compliant."
+  },
+  "/privacy-policy": {
+    "title": "Privacy Policy | Panha",
+    "description": "Learn how Panha (Panhacare Emotional Private Limited) collects, protects, and processes personal data in compliance with India's DPDP Act, 2023."
+  },
+  "/terms-and-conditions": {
+    "title": "Terms and Conditions | Panha",
+    "description": "Read the Terms and Conditions for Panha (Panhacare Emotional Private Limited), covering eligibility, peer support, sessions, and DPDP compliance."
+  },
+  "/videos/mental-health-matters": {
+    "title": "Panha Peer Support Community – Mental Health Matters | Panha",
+    "description": "Watch how Panha’s peer-support community across India helps students and young adults speak up early without stigma, because mental health is just as important as physical health."
+  },
+  "/videos/staying-on-top-of-mental-health": {
+    "title": "Panha Story – Staying on Top of Mental Health | Panha",
+    "description": "A Panha community member shares why prioritizing daily emotional well-being, active listening, and timely support keeps academic and career goals sustainable."
+  },
+  "/videos/healing-journey-peer-support": {
+    "title": "Panha Community Review – Healing Journey With Peer Support | Panha",
+    "description": "Real experience sharing how anonymous 1-on-1 conversations with trained Panha Buddies and qualified psychologists support emotional recovery."
+  },
+  "/videos/finding-someone-who-listens": {
+    "title": "Panha Peer Support – Finding Someone Who Listens | Panha",
+    "description": "See how having one safe, non-judgmental conversation in under a minute on Panha helps cut through loneliness and late-night overthinking."
+  },
+  "/videos/prioritizing-emotional-needs": {
+    "title": "Panha Emotional Support – Prioritizing Emotional Needs | Panha",
+    "description": "An honest conversation on setting healthy relationship boundaries and choosing emotional safety with support from Panha."
+  },
+  "/online-counselling-india": {
+    "title": "Best Online Counselling in India – Verified Psychologists | Panha",
+    "description": "Looking for the best online counselling in India? Book confidential 1-on-1 sessions with verified psychologists from ₹1,000, or talk to a trained Panha Buddy in under a minute."
+  },
+  "/counselling-in-delhi": {
+    "title": "Best Online Counselling in Delhi NCR – Top Psychologists | Panha",
+    "description": "Searching for the best counselling in Delhi NCR? Book confidential 1-on-1 online therapy with verified psychologists from ₹1,000 on Panha, or talk to a Buddy in under a minute."
+  },
+  "/emotional-support": {
+    "title": "Need Emotional Support Online? Talk Anonymously | Panha",
+    "description": "Need emotional support right now? Connect anonymously with a trained peer listener on Panha in under a minute, or book online counselling."
+  },
+  "/talk-to-someone": {
+    "title": "Talk to Someone Now – Anonymous Peer Listener | Panha",
+    "description": "Want someone to talk to right now? Connect anonymously with a trained peer listener on Panha in under a minute over private voice call or chat."
+  },
+  "/student-counselling": {
+    "title": "Student Counselling & Peer Support in India | Panha",
+    "description": "Affordable student counselling and anonymous peer support in India for college stress, hostel loneliness, placements, and exams on Panha."
+  },
+  "/peer-support-vs-therapy": {
+    "title": "Peer Support vs Counselling: Which Should You Choose? | Panha",
+    "description": "Not sure whether you need peer support or counselling? Understand the difference, when each helps most, and when to see a psychologist or psychiatrist."
+  },
+  "/anxiety-support": {
+    "title": "Anxiety Support & Online Counselling in India | Panha",
+    "description": "Get confidential anxiety support on Panha. Talk to a trained peer listener in under a minute or book online counselling with a qualified psychologist."
+  },
+  "/stress-support": {
+    "title": "Stress & Burnout Support Online | Panha India",
+    "description": "Feeling stretched thin by work or family pressure? Get immediate peer support on Panha or book confidential counselling with a psychologist."
+  },
+  "/loneliness-support": {
+    "title": "Loneliness Support – Talk to an Empathetic Listener | Panha",
+    "description": "Feeling lonely or disconnected? Connect with an empathetic peer listener on Panha in under a minute over anonymous audio or chat."
+  },
+  "/breakup-support": {
+    "title": "Breakup Support & Heartbreak Counselling | Panha India",
+    "description": "Going through a painful breakup? Talk anonymously to an empathetic listener on Panha in under a minute or book relationship counselling."
+  },
+  "/exam-stress-support": {
+    "title": "Exam Stress Support for Board, JEE, NEET & College | Panha",
+    "description": "Overwhelmed by Board, JEE, NEET, UPSC, or college exam pressure? Get anonymous peer support or student counselling on Panha."
+  },
+  "/overthinking-help": {
+    "title": "Help for Overthinking – Quiet Racing Thoughts | Panha",
+    "description": "Stuck in late-night overthinking loops? Talk anonymously to a trained peer listener on Panha in under a minute or book CBT counselling."
+  },
+  "/counselling-in/mumbai": {
+    "title": "Online Counselling in Mumbai – Psychologists | Panha",
+    "description": "Book confidential online counselling in Mumbai with qualified psychologists on Panha, or connect with a trained peer listener in under a minute."
+  },
+  "/counselling-in/bengaluru": {
+    "title": "Online Counselling in Bengaluru – Psychologists | Panha",
+    "description": "Access confidential online counselling in Bengaluru with qualified psychologists on Panha, or talk to a trained peer listener in under a minute."
+  },
+  "/counselling-in/pune": {
+    "title": "Online Counselling in Pune – Psychologists & Buddies | Panha",
+    "description": "Find confidential online counselling in Pune with qualified psychologists on Panha, or connect anonymously with a trained peer listener."
+  },
+  "/counselling-in/hyderabad": {
+    "title": "Online Counselling in Hyderabad – Psychologists | Panha",
+    "description": "Book private online counselling in Hyderabad with qualified psychologists on Panha, or talk to a trained peer listener in under a minute."
+  },
+  "/counselling-in/jaipur": {
+    "title": "Online Counselling in Jaipur – Psychologists | Panha",
+    "description": "Book confidential online counselling in Jaipur with qualified psychologists on Panha, or talk to a trained peer listener in under a minute."
+  },
+  "/counselling-in/chennai": {
+    "title": "Online Counselling in Chennai – Psychologists | Panha",
+    "description": "Book confidential online counselling in Chennai with qualified psychologists on Panha, or connect with a peer listener in under a minute."
+  },
+  "/counselling-in/kolkata": {
+    "title": "Online Counselling in Kolkata – Psychologists | Panha",
+    "description": "Access confidential online counselling in Kolkata with qualified psychologists on Panha, or talk to a trained peer listener in under a minute."
+  },
+  "/counselling-in/ahmedabad": {
+    "title": "Online Counselling in Ahmedabad – Psychologists | Panha",
+    "description": "Book private online counselling in Ahmedabad with qualified psychologists on Panha, or connect anonymously with a peer listener in under a minute."
+  },
+  "/counselling-in/chandigarh": {
+    "title": "Online Counselling in Chandigarh – Psychologists | Panha",
+    "description": "Access confidential online counselling in Chandigarh, Mohali, and Panchkula on Panha, or talk to a trained peer listener in under a minute."
+  },
+  "/counselling-in/lucknow": {
+    "title": "Online Counselling in Lucknow – Psychologists | Panha",
+    "description": "Book private online counselling in Lucknow with qualified Hindi and English psychologists on Panha, or connect with a peer listener now."
+  },
+  "/priyanka-bhardwaj": {
+    "title": "Priyanka Bhardwaj – Clinical Psychologist | Panha",
+    "description": "Book an online counselling session with Priyanka Bhardwaj (Clinical Psychologist) on Panha. Focus: CBT, Trauma & PTSD, Couples Therapy. Confidential…"
+  },
+  "/juhi": {
+    "title": "Juhi – Counselling Psychologist | Panha",
+    "description": "Book an online counselling session with Juhi (Counselling Psychologist) on Panha. Focus: CBT, Couples Therapy, Anxiety & Depression. Confidential 1-on-1…"
+  },
+  "/riya-616fba69": {
+    "title": "Test – Clinical Psychologist | Panha",
+    "description": "Book an online counselling session with Test (Clinical Psychologist) on Panha. Focus: Trauma & PTSD, Couples Therapy, CBT. Confidential 1-on-1 support."
+  },
+  "/himani-deswal": {
+    "title": "Himani Deswal – Clinical Psychologist | Panha",
+    "description": "Book an online counselling session with Himani Deswal (Clinical Psychologist) on Panha. Focus: CBT, Trauma & PTSD, Couples Therapy. Confidential 1-on-1…"
+  },
+  "/dr-sachitra-chakravorty": {
+    "title": "Dr. Sachitra Chakravorty – Counselling Psychologist | Panha",
+    "description": "Book an online counselling session with Dr. Sachitra Chakravorty (Counselling Psychologist) on Panha. Focus: CBT, Couples Therapy, Anxiety & Depression.…"
+  },
+  "/mohini-thukran": {
+    "title": "Mohini Thukran – Clinical Psychologist | Panha",
+    "description": "Book an online counselling session with Mohini Thukran (Clinical Psychologist) on Panha. Focus: CBT, Trauma & PTSD, Anxiety & Depression. Confidential…"
+  },
+  "/joshua-ferdinand-vinod-r": {
+    "title": "Joshua Ferdinand Vinod R – Counselling Psychologist | Panha",
+    "description": "Book an online counselling session with Joshua Ferdinand Vinod R (Counselling Psychologist) on Panha. Focus: CBT, Anxiety & Depression, Child &…"
+  },
+  "/tania-ghosh": {
+    "title": "Tania Ghosh – Clinical Psychologist | Panha",
+    "description": "Book an online counselling session with Tania Ghosh (Clinical Psychologist) on Panha. Focus: CBT, Trauma & PTSD, Couples Therapy. Confidential 1-on-1…"
+  },
+  "/aanchal-chauhan": {
+    "title": "Aanchal Chauhan – Counselling Psychologist | Panha",
+    "description": "Book an online counselling session with Aanchal Chauhan (Counselling Psychologist) on Panha. Focus: Trauma & PTSD, Couples Therapy, Anxiety & Depression.…"
+  },
+  "/aman-khandelwal": {
+    "title": "Aman Khandel – Clinical Psychologist | Panha",
+    "description": "Book an online counselling session with Aman Khandel (Clinical Psychologist) on Panha. Focus: CBT, Trauma & PTSD, Couples Therapy. Confidential 1-on-1…"
+  },
+  "/priyanshi": {
+    "title": "Priyanshi – Peer Listener for Anxiety | Panha",
+    "description": "Talk to Priyanshi on Panha. Focus: Anxiety, Academic Stress, Career Guidance. Healing takes courage, and we all have courage, even if we have to dig a…"
+  },
+  "/vridhi-v": {
+    "title": "Vridhi V – Peer Listener for Anxiety | Panha",
+    "description": "Talk to Vridhi V on Panha. Focus: Anxiety, Academic Stress, Depression. Hey there! I am Vridhi with an Msc in clinical Psychology. I provide a safe space…"
+  },
+  "/rhythm": {
+    "title": "Rhythm – Peer Listener for Academic Stress | Panha",
+    "description": "Talk to Rhythm on Panha. Focus: Academic Stress, Relationships, Loneliness. I can support students dealing with relationship issues, academic stress, and…"
+  },
+  "/kifah": {
+    "title": "Kifah – Peer Listener for Academic Stress | Panha",
+    "description": "Talk to Kifah on Panha. Focus: Academic Stress. Im Kifah, a future psychologist passionate about creating a safe space where people feel heard,…"
+  },
+  "/riddhi": {
+    "title": "Riddhi – Peer Listener for Relationships | Panha",
+    "description": "Talk to Riddhi on Panha. Focus: Relationships, Loneliness, Anxiety. Hey! Im Riddhi and I like being there for people when life feels heavy, because I…"
+  },
+  "/jahnavi": {
+    "title": "Jahnavi – Peer Listener for Academic Stress | Panha",
+    "description": "Talk to Jahnavi on Panha. Focus: Academic Stress, Work Stress, Loneliness. Hi! Im someone who believes everyone deserves a space to talk freely without…"
+  },
+  "/siya": {
+    "title": "Siya – Peer Listener for Loneliness | Panha",
+    "description": "Talk to Siya on Panha. Focus: Loneliness, Academic Stress, Relationships. A safe space where you can be yourself. If anxiety, depression, overthinking,…"
+  },
+  "/jagriti-kumari-jha": {
+    "title": "Jagriti Kumari Jha – Peer Listener for Anxiety | Panha",
+    "description": "Talk to Jagriti Kumari Jha on Panha. Focus: Anxiety, Relationships, Academic Stress. Consider this your place to gather your thoughts calmly without any…"
+  },
+  "/prakamyaa": {
+    "title": "Prakamyaa – Peer Listener for Anxiety & Depression | Panha",
+    "description": "Talk to Prakamyaa on Panha. Focus: Anxiety, Depression, Relationships. A conversation can be the first step toward feeling better. I provide a welcoming,…"
+  },
+  "/snehal-pandey": {
+    "title": "Snehal Pandey – Peer Listener for Relationships | Panha",
+    "description": "Talk to Snehal Pandey on Panha. Focus: Relationships, Anxiety, Academic Stress. Hi, Thank you for being here. I understand that reaching out can take a…"
+  },
+  "/swanandi-jadhav": {
+    "title": "Swanandi Jadhav – Peer Listener for Loneliness | Panha",
+    "description": "Talk to Swanandi Jadhav on Panha. Focus: Loneliness, Overthinking, Relationships. Before you scroll, let me ask you something... How long have you been…"
+  },
+  "/jerine-alex": {
+    "title": "Jerine Alex – Peer Listener for Anxiety & Depression | Panha",
+    "description": "Talk to Jerine Alex on Panha. Focus: Anxiety, Depression, Relationships. Im Jerine Alex, a Lawyer and Counselling Psychologist with an MSc from Christ…"
+  },
+  "/bhumika": {
+    "title": "Bhumika – Peer Listener for Anxiety & Work Stress | Panha",
+    "description": "Talk to Bhumika on Panha. Focus: Anxiety, Work Stress, Relationships. A safe space where you dont have to pretend youre okay. Some days, the hardest…"
+  },
+  "/manisha-prasad": {
+    "title": "Manisha Prasad – Peer Listener for Anxiety | Panha",
+    "description": "Talk to Manisha Prasad on Panha. Focus: Anxiety, Career Guidance, Loneliness. Everyone deserves a place where they feel heard, understood, and accepted.…"
+  },
+  "/pushpinder": {
+    "title": "Pushpinder – Peer Listener for Depression | Panha",
+    "description": "Talk to Pushpinder on Panha. Focus: Depression, Relationships, Academic Stress. Food Engineer + Rural Development + Psychology = Me understanding people…"
+  },
+  "/sonanya": {
+    "title": "Sonanya – Peer Listener for Anxiety & Relationships | Panha",
+    "description": "Talk to Sonanya on Panha. Focus: Anxiety, Relationships, Loneliness. I know how heavy life can feel because Ive carried it too. Growing up with a single…"
+  },
+  "/manasvi-kaushal": {
+    "title": "Manasvi Kaushal – Peer Listener for Relationships | Panha",
+    "description": "Talk to Manasvi Kaushal on Panha. Focus: Relationships, Academic Stress, Work Stress. A safe space where you dont have to pretend youre okay. If your…"
+  },
+  "/samayetri": {
+    "title": "Samayetri – Peer Listener for Anxiety & Depression | Panha",
+    "description": "Talk to Samayetri on Panha. Focus: Anxiety, Depression, Loneliness. Hi! Im Samayetri, an undergraduate student and Buddy at Panha with a passion for…"
+  },
+  "/himanshi": {
+    "title": "Himanshi – Peer Listener for Depression & Anxiety | Panha",
+    "description": "Talk to Himanshi on Panha. Focus: Depression, Anxiety, Relationships. A safe space to talk, without judgment. I understand what it feels like when your…"
+  },
+  "/ishani-garg": {
+    "title": "Ishani Garg – Peer Listener for Academic Stress | Panha",
+    "description": "Talk to Ishani Garg on Panha. Focus: Academic Stress, Career Guidance. Life can get overwhelming fast. Whether you are drowning in schoolwork, stressed…"
+  },
+  "/arshdeep-kaur": {
+    "title": "Arshdeep Kaur – Peer Listener for Anxiety | Panha",
+    "description": "Talk to Arshdeep Kaur on Panha. Focus: Anxiety, Depression, Loneliness. This is a non judgemental space. I am here to listen and provide a safe space for…"
+  },
+  "/ananya-kudva": {
+    "title": "Ananya Kudva – Peer Listener for Anxiety | Panha",
+    "description": "Talk to Ananya Kudva on Panha. Focus: Anxiety, Depression, Relationships. Hello there, I am a trained Panha Buddy, here to provide a safe and supportive…"
+  },
+  "/leenet": {
+    "title": "Leenet – Peer Listener for Anxiety & Academic Stress | Panha",
+    "description": "Talk to Leenet on Panha. Focus: Anxiety, Academic Stress, Loneliness. I studied psychology because peoples inner worlds have always mattered to me. Now I…"
+  },
+  "/siddhi": {
+    "title": "Siddhi – Peer Listener for Academic Stress | Panha",
+    "description": "Talk to Siddhi on Panha. Focus: Academic Stress, Work Stress, Relationships. Hi I am Siddhi Im glad you reached out for help. I believe that sometimes…"
+  },
+  "/abigail": {
+    "title": "Abigail – Peer Listener for Anxiety & Relationships | Panha",
+    "description": "Talk to Abigail on Panha. Focus: Anxiety, Relationships, Academic Stress. Sometimes, all we need is someone who truly listens. I believe everyone…"
+  },
+  "/chhavi-grewal": {
+    "title": "Chhavi Grewal – Peer Listener for Anxiety | Panha",
+    "description": "Talk to Chhavi Grewal on Panha. Focus: Anxiety, Relationships, Academic Stress. I believe that being heard can be incredibly healing. Im here to offer a…"
+  },
+  "/dakshvi-singh": {
+    "title": "Dakshvi Singh – Peer Listener for Academic Stress | Panha",
+    "description": "Talk to Dakshvi Singh on Panha. Focus: Academic Stress, Anxiety, Relationships. Psychology professional with strong passion for mental health and…"
+  },
+  "/shreya-sachin-lodha": {
+    "title": "Shreya sachin lodha – Peer Listener for Anxiety | Panha",
+    "description": "Talk to Shreya sachin lodha on Panha. Focus: Anxiety, Depression, Relationships. Winnie the Pooh used to say: Sometimes the smallest things take up the…"
+  },
+  "/haveed-hilal": {
+    "title": "Haveed Hilal – Peer Listener for Work Stress | Panha",
+    "description": "Talk to Haveed Hilal on Panha. Focus: Work Stress, Academic Stress, Loneliness. From being a very shy boy to being an initiator of projects, talks and…"
+  },
+  "/neha": {
+    "title": "Neha – Peer Listener for Anxiety & Academic Stress | Panha",
+    "description": "Talk to Neha on Panha. Focus: Anxiety, Academic Stress, Loneliness. Im a passionate about understanding people and emotions. I aim to provide a safe,…"
+  },
+  "/ms-mahek": {
+    "title": "Ms Mahek – Peer Listener for Anxiety & Depression | Panha",
+    "description": "Talk to Ms Mahek on Panha. Focus: Anxiety, Depression, Relationships. Im passionate about psychology and understanding the human mind. I enjoy…"
+  },
+  "/ishika": {
+    "title": "Ishika – Peer Listener for Career Guidance | Panha",
+    "description": "Talk to Ishika on Panha. Focus: Career Guidance, Academic Stress, Anxiety. Hi! Im here to provide a safe, supportive space where you can talk openly…"
+  },
+  "/diya-jain": {
+    "title": "Diya Jain – Peer Listener for Work Stress | Panha",
+    "description": "Talk to Diya Jain on Panha. Focus: Work Stress, Loneliness, Career Guidance. Hi there! I know how heavy things can feel when youre carrying them alone.…"
+  },
+  "/tanya": {
+    "title": "Tanya – Peer Listener for Anxiety & Relationships | Panha",
+    "description": "Talk to Tanya on Panha. Focus: Anxiety, Relationships, Work Stress. Ive always been the friend people come to when life feels heavy. I dont believe every…"
+  },
+  "/raghvee": {
+    "title": "Raghvee – Peer Listener for Anxiety & Relationships | Panha",
+    "description": "Talk to Raghvee on Panha. Focus: Anxiety, Relationships, Academic Stress. Sometimes all it takes is one safe conversation to change the way you see…"
+  },
+  "/aradhya": {
+    "title": "Aradhya – Peer Listener for Depression | Panha",
+    "description": "Talk to Aradhya on Panha. Focus: Depression, Academic Stress. Hey there! Life can get overwhelming, and sometimes all you need is a friend to talk things…"
+  },
+  "/angel-chopra": {
+    "title": "Angel Chopra – Peer Listener for Anxiety | Panha",
+    "description": "Talk to Angel Chopra on Panha. Focus: Anxiety, Depression, Academic Stress. Im Angel Chopra, a Psychology Honours student at Amity University. Im…"
+  },
+  "/darpita-sharma": {
+    "title": "Darpita sharma – Peer Listener for Relationships | Panha",
+    "description": "Talk to Darpita sharma on Panha. Focus: Relationships, Anxiety, Work Stress. Everyone deserves a space where they can be heard without the fear of being…"
+  },
+  "/moksha-s": {
+    "title": "Moksha S – Peer Listener for Anxiety & Depression | Panha",
+    "description": "Talk to Moksha S on Panha. Focus: Anxiety, Depression, Relationships. I care about creating spaces where people feel understood and not judged. I am…"
+  },
+  "/dhvani": {
+    "title": "Dhvani – Peer Listener for Anxiety & Loneliness | Panha",
+    "description": "Talk to Dhvani on Panha. Focus: Anxiety, Loneliness, Work Stress. If youre looking for someone who will walk alongside you through moments of self-doubt,…"
+  },
+  "/yashvi-rathi": {
+    "title": "Yashvi Rathi – Peer Listener for Anxiety | Panha",
+    "description": "Talk to Yashvi Rathi on Panha. Focus: Anxiety, Relationships, Depression. I come from a psychological background, with an interest in helping people. I…"
+  }
+}

@@ -1,0 +1,3 @@
+# The workers.dev address stays out of search results. A custom domain is unaffected.
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex

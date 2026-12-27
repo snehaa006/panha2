@@ -1,0 +1,123 @@
+/*
+ * The booking dialog dressed in a page's own design. The dialog gets the class `bk` next to the design's
+ * root class (`pr`), which supplies the fonts and colours used here.
+ */
+.bk[data-slot='dialog-content'] {
+  --bk-line: color-mix(in srgb, var(--ink) 16%, transparent);
+  --bk-tint: color-mix(in srgb, var(--bk-accent) 10%, #fff);
+  border: 0;
+  border-radius: 28px;
+  color: var(--ink);
+  background: #fff;
+
+  &.pr {
+    --bk-accent: var(--blue);
+  }
+
+  h2 {
+    font-size: 30px;
+    font-weight: inherit;
+    color: var(--ink);
+  }
+  p,
+  p.text-sm {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--ink-soft);
+  }
+  > div:first-child {
+    padding: 28px 32px 22px;
+    border-color: var(--bk-line);
+    background: none;
+    > div:last-child {
+      display: none;
+    }
+  }
+  label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ink);
+  }
+  button[aria-pressed],
+  input[type='date'] {
+    border: 1.5px solid var(--bk-line);
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--ink);
+    background: #fff;
+    box-shadow: none;
+    cursor: pointer;
+    svg {
+      color: var(--ink-soft);
+    }
+    span {
+      font-size: 17px;
+      font-weight: 500;
+    }
+    &:hover {
+      border-color: var(--bk-accent);
+    }
+  }
+  button[aria-pressed='true'] {
+    border-color: var(--bk-accent);
+    background: var(--bk-tint);
+    svg {
+      color: var(--bk-accent);
+    }
+  }
+  .border-dashed,
+  .bg-red-50 {
+    border: 1.5px dashed var(--bk-line);
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--ink-soft);
+    background: none;
+  }
+  .rounded-3xl {
+    border: 0;
+    border-radius: 18px;
+    background: var(--bk-tint);
+    .rounded-full {
+      display: none;
+    }
+    .font-bold,
+    .text-3xl {
+      font-size: 19px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .text-\[10px\] {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 400;
+      letter-spacing: 0;
+      text-transform: none;
+      color: var(--ink-soft);
+    }
+    .text-3xl {
+      font-size: 30px;
+    }
+  }
+  [data-slot='button'] {
+    height: 56px;
+    border-radius: 99px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+    background: var(--bk-accent);
+    box-shadow: none;
+    translate: none;
+  }
+  @media (max-width: 640px) {
+    > div:first-child,
+    > div:last-of-type {
+      padding-inline: 20px;
+    }
+  }
+}

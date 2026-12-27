@@ -1,0 +1,48 @@
+# Panha website, professional design
+
+A Vite + React + TypeScript build of [panhacare.com](https://www.panhacare.com) in a calm, professional design with 3D scenes, with Tailwind CSS v4, shadcn/ui and dynamic routing.
+
+```bash
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # type-check and production build in dist/
+```
+
+## Routing
+
+Routes are declared in `src/App.tsx`. Four of them are dynamic and render from `src/data`:
+
+| Route | Renders | Data |
+| --- | --- | --- |
+| `/:slug` | Support topic or buddy/therapist profile | `landing-pages.json`, `buddies.json`, `therapists.json` |
+| `/counselling-in/:city` | City page | `landing-pages.json` |
+| `/for-organizations/:segment` | Organisation page | `src/pages/organizations` |
+| `/videos/:slug` | Video story | `videos.ts` |
+
+Add an entry to a data file and its page exists. New topic pages also need a title and description in `seo.json`.
+
+## Where things are
+
+- `src/professional` holds the design: home page, buddy and therapist pages, artwork and styles.
+- `src/shared/content.ts` holds the words of the home page, `src/profile/content.ts` those of the profiles.
+- `src/data` holds buddies, therapists, support topics and videos.
+- `/classic` keeps the previous home page.
+
+## Deploying
+
+The site runs on Cloudflare Workers static assets, configured in `wrangler.jsonc`:
+
+```bash
+npm run build && npx wrangler deploy
+```
+
+Wrangler reads `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` from the environment. Never commit them.
+
+## Backend
+
+The site has no backend. Two forms post JSON and show an error until an API answers:
+
+- Newsletter: `POST /api/subscribe`
+- Demo request: `POST /api/contact`
+
+Set `VITE_API_URL` if the API lives on another origin. Booking hands over to the Panha app, because sign-in and payment need a server.

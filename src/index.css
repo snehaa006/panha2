@@ -1,0 +1,123 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import './theme.css';
+@plugin '@iconify/tailwind4';
+
+@custom-variant dark (&:is(.dark *));
+
+/* ---------- Gopher typeface ---------- */
+@font-face {
+  font-family: Gopher;
+  src: url('/fonts/Gopher-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: Gopher;
+  src: url('/fonts/Gopher-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Gopher;
+  src: url('/fonts/Gopher-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: Gopher;
+  src: url('/fonts/Gopher-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Gopher;
+  src: url('/fonts/Gopher-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: Gopher;
+  src: url('/fonts/Gopher-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-display: swap;
+}
+/* Arial resized to Gopher's metrics so text does not jump while the font loads. */
+@font-face {
+  font-family: 'Gopher Fallback';
+  src: local('Arial');
+  ascent-override: 87.67%;
+  descent-override: 25.63%;
+  line-gap-override: 0%;
+  size-adjust: 111.21%;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    scrollbar-width: thin;
+    scrollbar-color: oklch(70% 0 0 / 0.3) transparent;
+  }
+  html,
+  body {
+    @apply bg-background text-foreground;
+    height: 100%;
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Kept outside any layer on purpose: these win over responsive utilities such as `sm:line-clamp-none`. */
+.line-clamp-2,
+.line-clamp-3,
+.line-clamp-4 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.line-clamp-2 {
+  -webkit-line-clamp: 2;
+}
+.line-clamp-3 {
+  -webkit-line-clamp: 3;
+}
+.line-clamp-4 {
+  -webkit-line-clamp: 4;
+}
+
+/* Safari still styles scrollbars through these pseudo-elements. */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: oklch(70% 0 0 / 0.3);
+  border-radius: 4px;
+}
+
+/* ---------- Recognition strip ---------- */
+@utility animate-marquee-left {
+  width: max-content;
+  animation: marquee-left 40s linear infinite;
+  &:hover {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes marquee-left {
+  to {
+    transform: translateX(-33.33%);
+  }
+}
