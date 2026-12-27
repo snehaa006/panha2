@@ -42,7 +42,7 @@ function Entry({ therapist, nextSlot }: { therapist: TherapistProfile; nextSlot:
       <div className="pr-entry-name">
         <h3>
           {therapist.full_name}
-          <BadgeCheck size={22} strokeWidth={1.9} aria-label="Verified Psychologist" />
+          <BadgeCheck size="1.375rem" strokeWidth={1.9} aria-label="Verified Psychologist" />
         </h3>
         <p>{therapist.title}</p>
         <p className="pr-entry-years">
@@ -61,15 +61,15 @@ function Entry({ therapist, nextSlot }: { therapist: TherapistProfile; nextSlot:
       </div>
       <div className="pr-entry-book">
         <p>
-          <CalendarDays size={18} />
+          <CalendarDays size="1.125rem" />
           <b>{nextSlot?.label ?? card.noSlot}</b>
         </p>
         <p>
-          <Languages size={18} />
+          <Languages size="1.125rem" />
           {therapist.languages.join(' • ')}
         </p>
         <p>
-          <ShieldCheck size={18} />
+          <ShieldCheck size="1.125rem" />
           {card.privacy}
         </p>
         <div className="pr-actions">

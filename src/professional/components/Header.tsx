@@ -44,7 +44,7 @@ export default function Header({ current = 'Home' }: HeaderProps) {
       </Button>
       <Sheet>
         <SheetTrigger className="pr-menu-button" aria-label="Menu">
-          <Menu size={24} strokeWidth={1.8} />
+          <Menu size="1.5rem" strokeWidth={1.8} />
         </SheetTrigger>
         <SheetContent side="top" className="pr pr-sheet">
           <SheetTitle className="sr-only">Menu</SheetTitle>

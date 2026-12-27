@@ -57,7 +57,7 @@ export default function Stories() {
                     }}
                   >
                     <span>
-                      <Play size={24} fill="currentColor" strokeWidth={0} />
+                      <Play size="1.5rem" fill="currentColor" strokeWidth={0} />
                     </span>
                   </button>
                 </>

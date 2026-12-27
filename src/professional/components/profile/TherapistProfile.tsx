@@ -76,7 +76,7 @@ export default function TherapistProfile({ profile }: { profile: Therapist }) {
         <ul className="pr-recommended">
           {copy.recommended.items.map((item) => (
             <li key={item}>
-              <Check size={20} strokeWidth={2.2} />
+              <Check size="1.25rem" strokeWidth={2.2} />
               {item}
             </li>
           ))}

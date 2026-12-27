@@ -29,7 +29,7 @@ export default function Welcome({ copy, children }: WelcomeProps) {
             <span className="pr-live">{copy.status}</span> <span>{copy.statusNote}</span>
           </p>
           <button type="button" className="pr-share" title={share.title} onClick={shareLink}>
-            {isCopied ? <Check size={17} /> : <Share2 size={17} />}
+            {isCopied ? <Check size="1.0625rem" /> : <Share2 size="1.0625rem" />}
             <span aria-live="polite">{isCopied ? share.done : share.label}</span>
           </button>
         </div>
@@ -44,7 +44,7 @@ export default function Welcome({ copy, children }: WelcomeProps) {
           <img className="pr-welcome-arch" src={scene('arch')} alt="" />
         </div>
         <p className="pr-welcome-verified">
-          <BadgeCheck size={20} strokeWidth={1.9} />
+          <BadgeCheck size="1.25rem" strokeWidth={1.9} />
           {copy.verified}
         </p>
       </div>

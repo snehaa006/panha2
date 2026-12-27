@@ -10,16 +10,16 @@
 .pr-split {
   display: grid;
   grid-template-columns: var(--columns);
-  gap: 32px var(--columns-gap);
+  gap: 2rem var(--columns-gap);
   > header p {
-    margin-top: 16px;
+    margin-top: 1rem;
     color: var(--ink-soft);
   }
   > header .pr-btn {
     height: auto;
-    min-height: 52px;
-    margin-top: 32px;
-    padding-block: 12px;
+    min-height: 3.25rem;
+    margin-top: 2rem;
+    padding-block: 0.75rem;
     line-height: 1.25;
     white-space: normal;
   }
@@ -28,21 +28,21 @@
 /* ---------- Welcome: the arch and the chair ---------- */
 
 .pr-welcome {
-  --height: min(100svh, 1080px);
+  --height: min(100svh, 67.5rem);
   display: grid;
   /* The room is as wide as shows arch.webp from top to bottom, so the header never covers the arch. */
-  grid-template-columns: minmax(0, 1fr) min(46vw, (var(--height) - var(--edge)) * 1100 / 1595);
+  grid-template-columns: minmax(0, 1fr) min(46vw, var(--height) * 1100 / 1595);
   align-items: center;
-  gap: clamp(28px, 4.6vw, 88px);
+  gap: clamp(1.75rem, 4.6vw, 5.5rem);
   min-height: var(--height);
-  padding: var(--edge) var(--edge) 0 var(--start);
+  padding-left: var(--gutter);
 }
 .pr-welcome-copy {
-  max-width: 720px;
-  padding-block: 108px 40px;
+  max-width: 45rem;
+  padding-block: 6.75rem 2.5rem;
   h1 {
-    margin-top: 20px;
-    font-size: clamp(42px, 5vw, 84px);
+    margin-top: 1.25rem;
+    font-size: clamp(2.625rem, 5vw, 5.25rem);
     letter-spacing: -0.045em;
     line-height: 1;
   }
@@ -52,11 +52,11 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px 20px;
+  gap: 0.625rem 1.25rem;
   p {
     display: flex;
     flex-wrap: wrap;
-    gap: 2px 16px;
+    gap: 2px 1rem;
     color: var(--ink-soft);
   }
   .pr-live {
@@ -67,11 +67,11 @@
 .pr-share {
   display: flex;
   align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding-inline: 18px;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding-inline: 1.125rem;
   border-radius: 99px;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 500;
   background: #fff;
   cursor: pointer;
@@ -81,27 +81,27 @@
   }
 }
 .pr-welcome-role {
-  margin-top: 14px;
-  font-size: clamp(20px, 1.6vw, 25px);
+  margin-top: 0.875rem;
+  font-size: clamp(1.25rem, 1.6vw, 1.5625rem);
   font-weight: 500;
   letter-spacing: -0.02em;
   color: var(--blue);
 }
 .pr-welcome-bio {
-  margin-block: 22px 26px;
-  font-size: clamp(18px, 1.3vw, 20px);
+  margin-block: 1.375rem 1.625rem;
+  font-size: clamp(1.125rem, 1.3vw, 1.25rem);
   text-wrap: pretty;
   white-space: pre-wrap;
 }
 .pr-welcome-facts {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 26px;
-  margin-bottom: 32px;
+  gap: 0.5rem 1.625rem;
+  margin-bottom: 2rem;
   li {
     display: flex;
     align-items: center;
-    gap: 9px;
+    gap: 0.5625rem;
   }
   svg {
     color: var(--blue);
@@ -111,10 +111,10 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 0.75rem;
   small {
-    margin-left: 8px;
-    font-size: 16px;
+    margin-left: 0.5rem;
+    font-size: 1rem;
     color: var(--ink-soft);
   }
 }
@@ -122,8 +122,7 @@
   container-type: size;
   position: relative;
   align-self: stretch;
-  min-height: 560px;
-  border-radius: var(--round);
+  min-height: 35rem;
   overflow: hidden;
   background: #c3cdcf;
 }
@@ -160,14 +159,14 @@
 }
 .pr-welcome-verified {
   position: absolute;
-  left: 20px;
-  bottom: 20px;
+  left: 1.25rem;
+  bottom: 1.25rem;
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 18px 10px 14px;
+  gap: 0.5rem;
+  padding: 0.625rem 1.125rem 0.625rem 0.875rem;
   border-radius: 99px;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 500;
   background: #fff;
   svg {
@@ -179,12 +178,12 @@
 .pr-specialties {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 20px;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
   li {
-    padding: 6px 15px;
+    padding: 0.375rem 0.9375rem;
     border-radius: 99px;
-    font-size: 16px;
+    font-size: 1rem;
     background: #e3eaeb;
   }
   button {
@@ -194,33 +193,33 @@
   }
 }
 .pr-highlight {
-  margin-bottom: 28px;
+  margin-bottom: 1.75rem;
   font-family: Newsreader, serif;
-  font-size: 21px;
+  font-size: 1.3125rem;
   font-style: italic;
   line-height: 1.35;
 }
 .pr-facts {
   display: grid;
   grid-template-columns: repeat(4, minmax(min-content, 1fr));
-  gap: 32px clamp(20px, 2vw, 36px);
-  padding-top: clamp(48px, 5vw, 80px);
+  gap: 2rem clamp(1.25rem, 2vw, 2.25rem);
+  padding-top: clamp(3rem, 5vw, 5rem);
   dd {
-    font-size: clamp(38px, 3.9vw, 62px);
+    font-size: clamp(2.375rem, 3.9vw, 3.875rem);
     font-weight: 500;
     letter-spacing: -0.05em;
     line-height: 1.05;
     white-space: nowrap;
   }
   dt {
-    margin-top: 8px;
+    margin-top: 0.5rem;
     max-width: 13em;
     line-height: 1.35;
     color: var(--ink-soft);
   }
   .is-text dd {
-    margin-top: 8px;
-    font-size: 19px;
+    margin-top: 0.5rem;
+    font-size: 1.1875rem;
     letter-spacing: -0.01em;
     line-height: 1.4;
     white-space: normal;
@@ -229,14 +228,14 @@
 .pr-recommended {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  column-gap: 40px;
+  column-gap: 2.5rem;
   li {
     display: flex;
     align-items: center;
-    gap: 14px;
-    padding-block: 15px;
+    gap: 0.875rem;
+    padding-block: 0.9375rem;
     border-top: 1px solid var(--line);
-    font-size: 20px;
+    font-size: 1.25rem;
     letter-spacing: -0.015em;
   }
   svg {
@@ -246,33 +245,33 @@
 }
 .pr-credentials {
   margin-top: var(--space);
-  padding: var(--pad) var(--inset);
+  padding: var(--pad) var(--gutter);
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 48px clamp(40px, 6vw, 110px);
+  gap: 3rem clamp(2.5rem, 6vw, 6.875rem);
   color: #fff;
   background: var(--petrol);
   img {
-    width: min(100%, 330px);
-    margin: -34px 0 -6px -46px;
+    width: min(100%, 20.625rem);
+    margin: -2.125rem 0 -0.375rem -2.875rem;
   }
   h3 {
-    margin-bottom: 16px;
-    font-size: clamp(28px, 2.7vw, 42px);
+    margin-bottom: 1rem;
+    font-size: clamp(1.75rem, 2.7vw, 2.625rem);
     span {
       display: block;
-      margin-bottom: 4px;
+      margin-bottom: 0.25rem;
     }
   }
   p {
     max-width: 48ch;
-    margin-top: 8px;
+    margin-top: 0.5rem;
     color: #d3e0e2;
     text-wrap: pretty;
   }
 }
 .pr-paths {
-  margin-top: clamp(32px, 4vw, 56px);
+  margin-top: clamp(2rem, 4vw, 3.5rem);
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--edge);
@@ -283,8 +282,8 @@
     justify-content: space-between;
     width: 100%;
     height: 100%;
-    min-height: clamp(340px, 31vw, 460px);
-    padding: clamp(22px, 2.2vw, 34px);
+    min-height: clamp(21.25rem, 31vw, 28.75rem);
+    padding: clamp(1.375rem, 2.2vw, 2.125rem);
     border-radius: var(--round);
     overflow: hidden;
     text-align: left;
@@ -301,21 +300,21 @@
     order: -1;
     position: relative;
     max-width: 9em;
-    font-size: clamp(27px, 2.4vw, 38px);
+    font-size: clamp(1.6875rem, 2.4vw, 2.375rem);
   }
   img {
     position: absolute;
     right: -8%;
     bottom: -9%;
     width: 82%;
-    max-width: 400px;
+    max-width: 25rem;
     transition: scale 0.6s var(--ease);
   }
   svg {
     position: relative;
-    width: 50px;
-    height: 50px;
-    padding: 14px;
+    width: 3.125rem;
+    height: 3.125rem;
+    padding: 0.875rem;
     border-radius: 50%;
     background: #fff;
     transition:
@@ -335,11 +334,11 @@
 .pr-therapy-benefits {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  column-gap: 40px;
+  column-gap: 2.5rem;
   li {
-    padding-block: 24px;
+    padding-block: 1.5rem;
     border-top: 1px solid var(--line);
-    font-size: clamp(23px, 2vw, 31px);
+    font-size: clamp(1.4375rem, 2vw, 1.9375rem);
     font-weight: 500;
     letter-spacing: -0.03em;
     line-height: 1.15;
@@ -352,9 +351,9 @@
   display: flex;
   flex-wrap: wrap;
   align-content: start;
-  gap: 10px clamp(24px, 3vw, 48px);
+  gap: 0.625rem clamp(1.5rem, 3vw, 3rem);
   font-family: Newsreader, serif;
-  font-size: clamp(27px, 2.9vw, 46px);
+  font-size: clamp(1.6875rem, 2.9vw, 2.875rem);
   font-style: italic;
   letter-spacing: -0.02em;
   line-height: 1.2;
@@ -363,7 +362,7 @@
   }
 }
 .pr-ways-to-connect {
-  margin-top: clamp(32px, 4vw, 56px);
+  margin-top: clamp(2rem, 4vw, 3.5rem);
   .pr-service {
     position: relative;
   }
@@ -371,17 +370,17 @@
     height: 100%;
   }
   .pr-service-foot {
-    margin-top: 24px;
+    margin-top: 1.5rem;
   }
 }
 .pr-tag {
   position: absolute;
   z-index: 1;
-  top: 24px;
-  left: 24px;
-  padding: 8px 16px;
+  top: 1.5rem;
+  left: 1.5rem;
+  padding: 0.5rem 1rem;
   border-radius: 99px;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 500;
   line-height: 1.2;
   color: var(--ink);
@@ -389,19 +388,19 @@
 }
 .pr-pledge {
   margin-top: var(--space);
-  padding: var(--pad) var(--inset);
+  padding: var(--pad) var(--gutter);
   background: var(--sage);
   ul {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(20px, 4vw, 72px);
+    gap: clamp(1.25rem, 4vw, 4.5rem);
   }
   a {
     display: block;
     text-align: center;
   }
   img {
-    width: min(118%, 420px);
+    width: min(118%, 26.25rem);
     max-width: none;
     margin: -2% auto -6%;
     position: relative;
@@ -413,7 +412,7 @@
     scale: 1.05;
   }
   h3 {
-    font-size: clamp(22px, 2.1vw, 34px);
+    font-size: clamp(1.375rem, 2.1vw, 2.125rem);
   }
 }
 
@@ -429,8 +428,8 @@
   }
   [data-slot='accordion-trigger'] {
     align-items: center;
-    padding-block: 23px;
-    font-size: clamp(20px, 1.6vw, 25px);
+    padding-block: 1.4375rem;
+    font-size: clamp(1.25rem, 1.6vw, 1.5625rem);
     font-weight: 500;
     letter-spacing: -0.02em;
     line-height: 1.25;
@@ -441,11 +440,11 @@
     }
   }
   [data-slot='accordion-content'] {
-    font-size: 18px;
+    font-size: 1.125rem;
     color: var(--ink-soft);
     > div {
       max-width: 64ch;
-      padding-bottom: 28px;
+      padding-bottom: 1.75rem;
     }
   }
 }
@@ -453,14 +452,14 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 12px 40px;
-  padding-block: 36px 44px;
-  font-size: 16px;
+  gap: 0.75rem 2.5rem;
+  padding-block: 2.25rem 2.75rem;
+  font-size: 1rem;
   color: var(--ink-soft);
   p:last-child {
     display: flex;
     flex-wrap: wrap;
-    gap: 4px 24px;
+    gap: 0.25rem 1.5rem;
   }
   b {
     font-weight: 600;
@@ -468,7 +467,7 @@
   }
   a {
     text-decoration: underline;
-    text-underline-offset: 4px;
+    text-underline-offset: 0.25rem;
     &:hover {
       color: var(--blue);
     }
@@ -490,7 +489,7 @@
   }
   .pr-heading-row:has(> p) {
     flex-direction: column;
-    gap: 10px;
+    gap: 0.625rem;
   }
 }
 
@@ -501,7 +500,7 @@
     align-items: stretch;
     gap: 0;
     min-height: 0;
-    padding: var(--edge) var(--edge) 0;
+    padding: 3.75rem 0 0;
   }
   .pr-welcome-room {
     min-height: 0;
@@ -512,21 +511,21 @@
     bottom: auto;
   }
   .pr-welcome-verified {
-    left: 14px;
-    bottom: 14px;
+    left: 0.875rem;
+    bottom: 0.875rem;
   }
   .pr-welcome-copy {
-    padding: 20px calc(var(--gutter) - var(--edge)) 0;
+    padding: 1.25rem var(--gutter) 0;
     h1 {
-      margin-top: 14px;
+      margin-top: 0.875rem;
     }
   }
   .pr-welcome-actions {
     .pr-btn {
       flex: 1 1 auto;
       height: auto;
-      min-height: 52px;
-      padding: 8px 18px;
+      min-height: 3.25rem;
+      padding: 0.5rem 1.125rem;
       line-height: 1.2;
       white-space: normal;
     }
@@ -540,7 +539,7 @@
   /* The icon alone is enough next to the status; the label stays for screen readers. */
   .pr-share {
     position: relative;
-    padding-inline: 14px;
+    padding-inline: 0.875rem;
     span {
       position: absolute;
       clip-path: inset(50%);
@@ -553,10 +552,10 @@
     grid-column: 1 / -1;
   }
   .pr-recommended {
-    column-gap: 16px;
+    column-gap: 1rem;
     li {
-      gap: 9px;
-      font-size: 17px;
+      gap: 0.5625rem;
+      font-size: 1.0625rem;
       line-height: 1.25;
     }
   }
@@ -566,56 +565,56 @@
     grid-template-columns: minmax(0, 1fr);
   }
   .pr-credentials img {
-    width: 250px;
+    width: 15.625rem;
   }
   .pr-paths button {
-    min-height: 300px;
+    min-height: 18.75rem;
   }
   .pr-paths img {
     width: 66%;
   }
   .pr-pledge {
     ul {
-      gap: 8px;
-      margin-top: 12px;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
     }
     a {
       display: grid;
-      grid-template-columns: 132px 1fr;
+      grid-template-columns: 8.25rem 1fr;
       align-items: center;
-      gap: 12px;
+      gap: 0.75rem;
       text-align: left;
     }
     img {
-      width: 150px;
-      margin: -12px;
+      width: 9.375rem;
+      margin: -0.75rem;
       left: 0;
       translate: none;
     }
     h3 {
-      font-size: 25px;
+      font-size: 1.5625rem;
     }
   }
   .pr-end-notes {
-    padding-bottom: 116px;
+    padding-bottom: 7.25rem;
   }
   .pr-bar-fixed {
     position: fixed;
     z-index: 30;
-    inset: auto 8px max(8px, env(safe-area-inset-bottom));
+    inset: auto 0.5rem max(0.5rem, env(safe-area-inset-bottom));
     display: flex;
     align-items: center;
-    gap: 11px;
-    padding: 8px 9px 8px 8px;
+    gap: 0.6875rem;
+    padding: 0.5rem 0.5625rem 0.5rem 0.5rem;
     .pr-btn {
-      padding-inline: 17px;
+      padding-inline: 1.0625rem;
     }
     border-radius: 99px;
     background: #fff;
-    box-shadow: 0 6px 28px rgb(18 51 59 / 0.2);
+    box-shadow: 0 0.375rem 1.75rem rgb(18 51 59 / 0.2);
     img {
-      width: 48px;
-      height: 48px;
+      width: 3rem;
+      height: 3rem;
       border-radius: 50%;
       object-fit: cover;
       object-position: 50% 20%;
@@ -633,7 +632,7 @@
       font-weight: 600;
     }
     small {
-      font-size: 14px;
+      font-size: 0.875rem;
       white-space: nowrap;
       color: var(--ink-soft);
     }

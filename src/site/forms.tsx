@@ -124,7 +124,7 @@ export function DemoForm({ type, cta }: { type: string; cta: string }) {
                     <option key={option}>{option}</option>
                   ))}
                 </select>
-                <ChevronDown size={18} />
+                <ChevronDown size="1.125rem" />
               </div>
             </div>
             <Field label="No. of Employees / Students" name="size" placeholder="e.g. 500" />

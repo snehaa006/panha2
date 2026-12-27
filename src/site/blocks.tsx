@@ -136,7 +136,7 @@ export function Checks({ items }: { items: string[] }) {
     <ul className="b-checks">
       {items.map((item) => (
         <li key={item}>
-          <Check size={20} strokeWidth={2.3} />
+          <Check size="1.25rem" strokeWidth={2.3} />
           {item}
         </li>
       ))}
@@ -254,9 +254,9 @@ export function Table({ label, columns, rows, hasMarks = false }: TableProps) {
                   <td key={column}>
                     {hasMarks &&
                       (column === 1 ? (
-                        <Check className="is-yes" size={20} strokeWidth={2.4} aria-label="Yes" />
+                        <Check className="is-yes" size="1.25rem" strokeWidth={2.4} aria-label="Yes" />
                       ) : (
-                        <X className="is-no" size={20} strokeWidth={2.4} aria-label="No" />
+                        <X className="is-no" size="1.25rem" strokeWidth={2.4} aria-label="No" />
                       ))}
                     {cell}
                   </td>
@@ -423,7 +423,7 @@ export function Posters({ except, isQuoted = false, cta }: PostersProps) {
               <span>
                 <img src={story.thumbnailUrl} alt={story.title} loading="lazy" />
                 <i>
-                  <Play size={22} fill="currentColor" strokeWidth={0} />
+                  <Play size="1.375rem" fill="currentColor" strokeWidth={0} />
                 </i>
               </span>
               <h3>{story.title}</h3>
