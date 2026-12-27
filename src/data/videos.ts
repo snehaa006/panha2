@@ -1,12 +1,12 @@
 import type { VideoStory } from '@/lib/types'
+import { photo } from '@/shared/images'
 
 export const videoStories: VideoStory[] = [
   {
     slug: 'mental-health-matters',
     videoUrl:
       'https://res.cloudinary.com/dl259ncgd/video/upload/v1767050231/Your_Change_will_starts_from_here.Join_our_Peer_support_community_just_drop_message_in_comment_w_dkneht.mp4',
-    thumbnailUrl:
-      'https://res.cloudinary.com/dl259ncgd/video/upload/so_0/v1767050231/Your_Change_will_starts_from_here.Join_our_Peer_support_community_just_drop_message_in_comment_w_dkneht.jpg',
+    thumbnailUrl: photo('story-1'),
     title: 'Panha Peer Support Community – Mental Health Matters',
     quote: 'Mental health is just as important as physical health.',
     description:
@@ -16,8 +16,7 @@ export const videoStories: VideoStory[] = [
     slug: 'staying-on-top-of-mental-health',
     videoUrl:
       'https://res.cloudinary.com/dl259ncgd/video/upload/f_mp4,vc_h264,ac_aac,q_auto/v1767050232/WhatsApp_Video_2025-12-30_at_4.43.24_AM_huq6pr.mp4',
-    thumbnailUrl:
-      'https://res.cloudinary.com/dl259ncgd/video/upload/so_0/v1767050232/WhatsApp_Video_2025-12-30_at_4.43.24_AM_huq6pr.jpg',
+    thumbnailUrl: photo('story-2'),
     title: 'Panha Story – Staying on Top of Mental Health',
     quote: 'What is vital to my success is staying on top of my mental health.',
     description:
@@ -27,8 +26,7 @@ export const videoStories: VideoStory[] = [
     slug: 'healing-journey-peer-support',
     videoUrl:
       'https://res.cloudinary.com/dl259ncgd/video/upload/f_mp4,vc_h264,ac_aac,q_auto/v1767050234/WhatsApp_Video_2025-12-30_at_4.43.46_AM_euhllq.mp4',
-    thumbnailUrl:
-      'https://res.cloudinary.com/dl259ncgd/video/upload/so_0/v1767050234/WhatsApp_Video_2025-12-30_at_4.43.46_AM_euhllq.jpg',
+    thumbnailUrl: photo('story-3'),
     title: 'Panha Community Review – Healing Journey With Peer Support',
     quote: 'PANHA was super helpful in my healing journey.',
     description:
@@ -37,7 +35,7 @@ export const videoStories: VideoStory[] = [
   {
     slug: 'finding-someone-who-listens',
     videoUrl: 'https://res.cloudinary.com/dl259ncgd/video/upload/v1767050232/get_pmy1th.mp4',
-    thumbnailUrl: 'https://res.cloudinary.com/dl259ncgd/video/upload/so_0/v1767050232/get_pmy1th.jpg',
+    thumbnailUrl: photo('story-4'),
     title: 'Panha Peer Support – Finding Someone Who Listens',
     quote: 'Finding support changed everything for me.',
     description:
@@ -47,8 +45,7 @@ export const videoStories: VideoStory[] = [
     slug: 'prioritizing-emotional-needs',
     videoUrl:
       'https://res.cloudinary.com/dl259ncgd/video/upload/f_mp4,vc_h264,ac_aac,q_auto/v1767050234/Ky_theek_hai_ak_Relationship_chornaJab_apki_emotional_need_puri_na_ho_rahi_ho_panhacare_panha_pxjfte.mp4',
-    thumbnailUrl:
-      'https://res.cloudinary.com/dl259ncgd/video/upload/so_0/v1767050234/Ky_theek_hai_ak_Relationship_chornaJab_apki_emotional_need_puri_na_ho_rahi_ho_panhacare_panha_pxjfte.jpg',
+    thumbnailUrl: photo('story-5'),
     title: 'Panha Emotional Support – Prioritizing Emotional Needs',
     quote: "I learned it's okay to prioritize my emotional needs.",
     description:

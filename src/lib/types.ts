@@ -1,5 +1,3 @@
-import type { LucideIcon } from 'lucide-react'
-
 export interface BuddyProfile {
   id: string
   role: 'buddy'
@@ -73,17 +71,4 @@ export interface VideoStory {
   title: string
   quote: string
   description: string
-}
-
-export interface CallToAction {
-  label: string
-  href: string
-}
-
-export interface OrgFeature {
-  icon: LucideIcon
-  title: string
-  description: string
-  colorClass: string
-  bgClass: string
 }
