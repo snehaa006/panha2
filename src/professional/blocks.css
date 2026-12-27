@@ -83,8 +83,7 @@
   gap: 0 24px;
   min-height: clamp(520px, 42vw, 780px);
   margin: var(--edge) var(--edge) 0;
-  padding: 116px clamp(24px, 4vw, 72px) 48px
-    max(var(--gutter) - var(--edge), (100vw - 1720px) / 2 + var(--gutter));
+  padding: 116px var(--inset) 56px;
   border-radius: var(--round);
   overflow: hidden;
   background: var(--sky);
@@ -181,11 +180,11 @@
 
 .b-section {
   position: relative;
-  padding-top: clamp(80px, 9vw, 148px);
+  padding-top: var(--space);
   scroll-margin-top: 20px;
   .b-head {
     max-width: 920px;
-    margin-bottom: clamp(32px, 3.8vw, 60px);
+    margin-bottom: var(--lead);
   }
   .b-head p {
     margin-top: 18px;
@@ -204,8 +203,8 @@
   }
   &.is-split .b-wrap {
     display: grid;
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-    gap: 32px clamp(32px, 7vw, 120px);
+    grid-template-columns: var(--columns);
+    gap: 32px var(--columns-gap);
   }
   &.is-split .b-head {
     margin-bottom: 0;
@@ -216,11 +215,12 @@
 }
 .b-section.is-wall,
 .b-section.is-night {
-  margin: clamp(80px, 9vw, 148px) var(--edge) 0;
-  padding-block: clamp(48px, 5.4vw, 92px);
+  margin: var(--space) var(--edge) 0;
+  padding: var(--pad) var(--inset);
   border-radius: var(--round);
   .b-wrap {
-    max-width: calc(1720px - var(--edge) * 2);
+    max-width: none;
+    padding: 0;
   }
 }
 .b-section.is-wall {
@@ -517,10 +517,13 @@
 
 .b-figures {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), auto));
-  gap: 32px clamp(28px, 3.6vw, 64px);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px var(--edge);
+  &[data-count='3'] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
   dd {
-    font-size: clamp(42px, 4.8vw, 84px);
+    font-size: clamp(40px, 4.4vw, 72px);
     font-weight: 500;
     letter-spacing: -0.05em;
     line-height: 1;
@@ -538,15 +541,17 @@
 }
 .b-meters {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  align-items: center;
-  gap: 36px clamp(32px, 6vw, 110px);
-  padding: clamp(28px, 4.4vw, 76px);
+  grid-template-columns: var(--columns);
+  gap: 36px var(--columns-gap);
+  padding: var(--pad) clamp(24px, 4vw, 64px);
   border-radius: var(--round);
   background: #fff;
+  > .b-status {
+    grid-area: 2 / 1;
+    align-self: end;
+    justify-self: start;
+  }
   header {
-    grid-row: span 2;
-    align-self: start;
   }
   h3 {
     font-size: clamp(28px, 2.8vw, 46px);
@@ -752,12 +757,17 @@
 .b-prices {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--edge);
+  /* Name, price, description, list and button of all plans each share a line. */
+  grid-template-rows: repeat(5, auto);
+  gap: 0 var(--edge);
   li:not(.b-checks li) {
     position: relative;
-    display: flex;
-    flex-direction: column;
-    padding: clamp(24px, 2.1vw, 34px);
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    align-content: start;
+    /* The tag of the recommended plan sits in the room above the names. */
+    padding: 76px clamp(24px, 2.1vw, 34px) clamp(24px, 2.1vw, 34px);
     border-radius: var(--round);
     background: #fff;
   }
@@ -770,14 +780,15 @@
   }
   .b-tag {
     position: absolute;
-    top: 22px;
-    right: 22px;
+    top: 24px;
+    left: clamp(24px, 2.1vw, 34px);
   }
   h3 {
+    align-self: end;
     font-size: 24px;
   }
   .b-price {
-    margin-block: 26px 14px;
+    margin-block: 18px 14px;
     font-size: clamp(42px, 3.4vw, 58px);
     font-weight: 500;
     letter-spacing: -0.05em;
@@ -791,11 +802,12 @@
     letter-spacing: 0;
   }
   .b-checks {
+    align-content: start;
     margin-block: 24px 32px;
     font-size: 17px;
   }
   .pr-btn {
-    margin-top: auto;
+    align-self: end;
   }
 }
 .b-quotes {
@@ -958,7 +970,7 @@
 /* ---------- Long text ---------- */
 
 .b-prose {
-  padding-top: clamp(56px, 6vw, 96px);
+  padding-top: var(--space);
   font-size: 19px;
   line-height: 1.6;
   &:not(.b-chapters) > * {
@@ -995,8 +1007,8 @@
 }
 .b-chapters article {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  gap: 18px clamp(32px, 7vw, 120px);
+  grid-template-columns: var(--columns);
+  gap: 18px var(--columns-gap);
   padding-block: clamp(40px, 4.4vw, 72px);
   & + article {
     border-top: 1px solid var(--line);
@@ -1011,10 +1023,10 @@
 }
 .b-article {
   display: grid;
-  grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.2fr);
+  grid-template-columns: var(--columns);
   align-items: start;
-  gap: 32px clamp(32px, 7vw, 120px);
-  padding-top: clamp(64px, 7vw, 116px);
+  gap: 32px var(--columns-gap);
+  padding-top: var(--space);
   nav {
     position: sticky;
     top: 104px;
@@ -1122,8 +1134,8 @@
 }
 .b-contact {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  gap: 48px clamp(32px, 7vw, 120px);
+  grid-template-columns: var(--columns);
+  gap: 48px var(--columns-gap);
   h2 {
     font-size: clamp(30px, 2.8vw, 46px);
   }
@@ -1151,10 +1163,11 @@
 /* ---------- Closing: the round window ---------- */
 
 .b-closing {
-  margin-top: clamp(80px, 9vw, 148px);
+  margin-top: var(--space);
   min-height: clamp(500px, 40vw, 740px);
   display: grid;
   align-items: center;
+  padding-inline: var(--inset);
   color: #fff;
   background: #143f48;
   > img {
@@ -1169,7 +1182,7 @@
     position: relative;
     width: min(50%, 780px);
     /* Room for the plants at the foot of the wall. */
-    padding: clamp(56px, 6vw, 110px) 0 clamp(150px, 14vw, 250px) clamp(24px, 5vw, 84px);
+    padding-block: var(--pad) clamp(150px, 14vw, 250px);
   }
   h2 {
     font-size: clamp(38px, 4.4vw, 78px);
@@ -1197,6 +1210,12 @@
 }
 
 @media (max-width: 1100px) {
+  .b-prices {
+    grid-template-rows: none;
+    > li:nth-child(n + 3) {
+      margin-top: var(--edge);
+    }
+  }
   .b-closing {
     min-height: 560px;
     align-items: start;
@@ -1207,7 +1226,7 @@
     > div {
       width: auto;
       max-width: 620px;
-      padding: clamp(44px, 7vw, 72px) clamp(24px, 5vw, 56px) 230px;
+      padding-block: var(--pad) 230px;
     }
   }
   .b-points,
@@ -1226,13 +1245,34 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+@media (max-width: 900px) {
+  .b-section.is-split .b-wrap,
+  .b-chapters article,
+  .b-article,
+  .b-contact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .b-article nav {
+    position: static;
+    max-height: none;
+  }
+}
 @media (max-width: 767px) {
+  .b-meters > .b-status {
+    grid-area: auto;
+  }
+  .b-prices > li:not(.is-best) {
+    padding-top: 28px !important;
+  }
+  .b-prices > li + li {
+    margin-top: var(--edge);
+  }
   .b-opening {
     display: flex;
     flex-direction: column-reverse;
     align-items: stretch;
     min-height: 0;
-    padding: 76px 22px 34px;
+    padding: 76px var(--inset) 40px;
   }
   .b-opening-art {
     align-self: center;

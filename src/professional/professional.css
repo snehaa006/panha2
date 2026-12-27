@@ -37,8 +37,18 @@
   --sage: #dbe5d8;
   --edge: 12px;
   --round: 32px;
-  --gutter: clamp(20px, 4.4vw, 72px);
-  --space: clamp(88px, 11vw, 168px);
+  --gutter: clamp(24px, 5.5vw, 88px);
+  /* Everything lines up on one edge: `--start` is its distance from the side of the page, `--inset` the same
+     line measured from inside a panel. 100% stands for the full width, so use them on full-width elements. */
+  --start: max(var(--gutter), (100% - 1720px) / 2 + var(--gutter));
+  --inset: calc(var(--start) - var(--edge));
+  /* Between sections, inside panels, and between a heading and what it introduces. */
+  --space: clamp(80px, 8.4vw, 136px);
+  --pad: clamp(44px, 5.4vw, 88px);
+  --lead: clamp(32px, 3.6vw, 56px);
+  /* The two columns every split section shares. */
+  --columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  --columns-gap: clamp(32px, 7vw, 120px);
   --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
 
   font-family: 'Hanken Grotesk', system-ui, sans-serif;
@@ -148,7 +158,7 @@
   top: 24px;
   left: 50%;
   translate: -50% 0;
-  width: min(1120px, 100% - 48px);
+  width: calc(100% - 2 * var(--start));
   height: 62px;
   padding: 0 10px 0 24px;
   display: flex;
@@ -318,9 +328,8 @@
 .pr-stats {
   padding-top: clamp(48px, 6vw, 88px);
   display: grid;
-  grid-template-columns: repeat(4, auto);
-  justify-content: space-between;
-  gap: 32px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px var(--edge);
   > div {
     display: flex;
     flex-direction: column-reverse;
@@ -342,7 +351,7 @@
 /* Stories */
 .pr-stories {
   margin-top: var(--space);
-  padding: clamp(28px, 5vw, 80px);
+  padding: var(--pad) var(--inset);
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
   grid-template-rows: auto 1fr;
@@ -481,14 +490,14 @@
   --row: 72px;
   --entry: 234px;
   --photo: clamp(230px, 21vw, 310px);
-  margin-top: clamp(32px, 4vw, 56px);
+  margin-top: var(--lead);
   border-bottom: 1px solid var(--line);
   > li {
     position: relative;
     display: grid;
     grid-template-columns: 1fr auto;
     align-items: center;
-    padding-inline: 84px 24px;
+    padding-inline: 68px 0;
     border-top: 1px solid var(--line);
     transition:
       padding 0.5s var(--ease),
@@ -498,13 +507,14 @@
     > img {
       position: absolute;
       top: 12px;
-      left: 12px;
+      left: 0;
       width: 48px;
       height: 48px;
       object-fit: cover;
       object-position: 50% 20%;
       border-radius: 14px;
       transition:
+        left 0.5s var(--ease),
         width 0.5s var(--ease),
         height 0.5s var(--ease);
     }
@@ -534,6 +544,7 @@
       border-color: transparent;
     }
     > img {
+      left: 12px;
       width: var(--photo);
       height: calc(var(--row) + var(--entry) - 24px);
     }
@@ -627,10 +638,10 @@
   }
 }
 .pr-media {
-  margin-top: clamp(64px, 7vw, 110px);
+  margin-top: var(--space);
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  gap: 40px clamp(32px, 7vw, 120px);
+  grid-template-columns: var(--columns);
+  gap: 40px var(--columns-gap);
   li {
     border-top: 1px solid var(--line);
     &:last-child {
@@ -676,8 +687,8 @@
 /* Services */
 .pr-services-head {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  gap: 32px clamp(32px, 7vw, 120px);
+  grid-template-columns: var(--columns);
+  gap: 32px var(--columns-gap);
 }
 .pr-statement {
   font-size: clamp(24px, 2.35vw, 37px);
@@ -686,9 +697,9 @@
   line-height: 1.25;
 }
 .pr-services {
-  margin-top: clamp(48px, 6vw, 88px);
+  margin-top: var(--lead);
   display: grid;
-  grid-template-columns: 1.16fr 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--edge);
 }
 .pr-service {
@@ -751,7 +762,7 @@
 .pr-folders {
   --tab: 58px;
   --body: clamp(270px, 100svh - 480px, 420px);
-  margin-top: clamp(32px, 4vw, 56px);
+  margin-top: var(--lead);
   /* Room for the finished stack to rest a moment before it scrolls away. */
   &::after {
     content: '';
@@ -848,7 +859,7 @@
 
 /* Reviews */
 .pr-moon {
-  margin-top: calc(var(--space) - 80px);
+  margin-top: var(--space);
   background: #124048;
 }
 .pr-moon-scene {
@@ -894,16 +905,20 @@
   }
 }
 .pr-reviews {
-  padding-top: clamp(72px, 8vw, 120px);
+  padding-top: var(--lead);
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  align-items: start;
   gap: var(--edge);
+  /* The cards of a column share its height, so all columns start and end on the same line. */
   ul {
-    display: grid;
+    display: flex;
+    flex-direction: column;
     gap: var(--edge);
   }
   li {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
     padding: 26px;
     border-radius: 24px;
     background: #fff;
@@ -918,6 +933,7 @@
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 2px 12px;
+    margin-top: auto;
     font-size: 15px;
   }
   b {
@@ -943,13 +959,13 @@
 .pr-app {
   margin-top: var(--space);
   height: clamp(560px, 50vw, 980px);
+  padding: var(--pad) var(--inset) 0;
   background: linear-gradient(#83b9dd, #cfe3ee 58%, #f3ece2);
 }
 .pr-app-copy {
   position: relative;
   z-index: 2;
   width: 46%;
-  padding: clamp(32px, 5vw, 84px) 0 0 clamp(28px, 5vw, 84px);
   h2 + p {
     margin-top: 18px;
     font-size: 21px;
@@ -1022,8 +1038,8 @@
 /* Contact */
 .pr-contact {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  gap: 48px clamp(32px, 7vw, 120px);
+  grid-template-columns: var(--columns);
+  gap: 48px var(--columns-gap);
   h3 {
     margin-top: 40px;
     font-size: 24px;
@@ -1130,7 +1146,7 @@
 /* Footer */
 .pr-footer {
   margin-block: var(--space) var(--edge);
-  padding: clamp(28px, 5vw, 80px) clamp(24px, 5vw, 80px) 32px;
+  padding: var(--pad) var(--inset) 32px;
   color: #fff;
   background: var(--petrol);
   h3 {
@@ -1144,9 +1160,9 @@
 }
 .pr-newsletter {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  align-items: end;
-  gap: 32px clamp(32px, 7vw, 120px);
+  grid-template-columns: var(--columns);
+  align-items: start;
+  gap: 32px var(--columns-gap);
   > p {
     max-width: 17em;
     font-size: clamp(28px, 2.9vw, 46px);
@@ -1256,8 +1272,8 @@
 .pr-whatsapp {
   position: fixed;
   z-index: 30;
-  right: 24px;
-  bottom: 24px;
+  right: 16px;
+  bottom: 16px;
   display: flex;
   align-items: center;
   padding: 7px;
@@ -1304,7 +1320,41 @@
   }
 }
 
+/* Keeps the last line clear of the WhatsApp button. */
+@media (max-width: 1640px) {
+  .pr-footer-end {
+    padding-bottom: 60px;
+  }
+}
+/* Picture, title, text, quote and button of the three services each share a line. */
+@media (min-width: 1101px) {
+  .pr-services {
+    grid-template-rows: repeat(5, auto);
+    row-gap: 0;
+  }
+  .pr-service {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    h3 {
+      align-self: end;
+    }
+  }
+  .pr-sculpture {
+    justify-self: center;
+  }
+}
+
 @media (max-width: 1100px) {
+  .pr-folders > li {
+    > div {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    }
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
   .pr-stories {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   }
@@ -1352,7 +1402,6 @@
 @media (max-width: 900px) {
   .pr-header {
     top: 20px;
-    width: calc(100% - 40px);
     height: 58px;
     padding: 0 8px 0 20px;
   }
@@ -1374,14 +1423,13 @@
     --photo: 60px;
     > li {
       grid-template-columns: 1fr;
-      &,
+      padding-inline: 76px 0;
       &.is-open {
         padding-inline: 88px 16px;
       }
       > img,
       &.is-open > img {
         top: 12px;
-        left: 12px;
         width: 60px;
         height: 60px;
       }
@@ -1437,7 +1485,6 @@
   }
   .pr-app-copy {
     width: auto;
-    padding-right: 28px;
   }
   .pr-phones {
     inset: auto -7% 0;
@@ -1602,13 +1649,6 @@
     .pr-stores {
       flex-direction: row;
     }
-  }
-  .pr-footer-end {
-    padding-bottom: 72px;
-  }
-  .pr-whatsapp {
-    right: 16px;
-    bottom: 16px;
   }
 }
 

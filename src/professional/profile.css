@@ -9,8 +9,8 @@
 /* Heading on the left, its content on the right. */
 .pr-split {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  gap: 32px clamp(32px, 7vw, 120px);
+  grid-template-columns: var(--columns);
+  gap: 32px var(--columns-gap);
   > header p {
     margin-top: 16px;
     color: var(--ink-soft);
@@ -35,7 +35,7 @@
   align-items: center;
   gap: clamp(28px, 4.6vw, 88px);
   min-height: var(--height);
-  padding: var(--edge) var(--edge) 0 max(var(--gutter), (100vw - 1720px) / 2 + var(--gutter));
+  padding: var(--edge) var(--edge) 0 var(--start);
 }
 .pr-welcome-copy {
   max-width: 720px;
@@ -202,8 +202,8 @@
 }
 .pr-facts {
   display: grid;
-  grid-template-columns: auto auto minmax(0, 1fr) minmax(0, 1.5fr);
-  gap: 32px clamp(32px, 5vw, 88px);
+  grid-template-columns: repeat(4, minmax(min-content, 1fr));
+  gap: 32px clamp(20px, 2vw, 36px);
   padding-top: clamp(48px, 5vw, 80px);
   dd {
     font-size: clamp(38px, 3.9vw, 62px);
@@ -246,7 +246,7 @@
 }
 .pr-credentials {
   margin-top: var(--space);
-  padding: clamp(28px, 4.4vw, 72px);
+  padding: var(--pad) var(--inset);
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 48px clamp(40px, 6vw, 110px);
@@ -389,7 +389,7 @@
 }
 .pr-pledge {
   margin-top: var(--space);
-  padding: clamp(28px, 5vw, 80px) clamp(24px, 5vw, 80px) clamp(28px, 3.6vw, 56px);
+  padding: var(--pad) var(--inset);
   background: var(--sage);
   ul {
     display: grid;

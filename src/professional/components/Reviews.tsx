@@ -1,5 +1,5 @@
 import { useRef } from 'react'
-import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } from 'framer-motion'
+import { motion, useScroll, useTransform } from 'framer-motion'
 import { Button } from '@/components/ui/button'
 import Stars from '@/shared/Stars'
 import SiteLink from '@/shared/SiteLink'
@@ -19,13 +19,10 @@ const columns = reviews.rows.flat().reduce<{ height: number; items: Review[] }[]
   Array.from({ length: 4 }, () => ({ height: 0, items: [] })),
 )
 
-function Column({ index, progress }: { index: number; progress: MotionValue<number> }) {
-  const isCalm = useReducedMotion()
-  const shift = index % 2 ? 70 : -30
-  const y = useTransform(progress, [0, 1], [shift, -shift])
+function Column({ items }: { items: Review[] }) {
   return (
-    <motion.ul style={isCalm ? undefined : { y }}>
-      {columns[index].items.map((review) => (
+    <ul>
+      {items.map((review) => (
         <li key={review.name}>
           <Stars count={review.stars} />
           <p>{review.text}</p>
@@ -35,15 +32,13 @@ function Column({ index, progress }: { index: number; progress: MotionValue<numb
           </footer>
         </li>
       ))}
-    </motion.ul>
+    </ul>
   )
 }
 
 export default function Reviews() {
   const sceneRef = useRef<HTMLDivElement>(null)
-  const wallRef = useRef<HTMLDivElement>(null)
   const view = useScroll({ target: sceneRef, offset: ['start end', 'end start'] }).scrollYProgress
-  const wall = useScroll({ target: wallRef, offset: ['start end', 'end start'] }).scrollYProgress
   const drift = useTransform(view, [0, 1], ['-46%', '34%'])
 
   return (
@@ -63,9 +58,9 @@ export default function Reviews() {
           </div>
         </div>
       </div>
-      <div ref={wallRef} className="pr-wrap pr-reviews">
-        {columns.map((column, index) => (
-          <Column key={column.items[0].name} index={index} progress={wall} />
+      <div className="pr-wrap pr-reviews">
+        {columns.map((column) => (
+          <Column key={column.items[0].name} items={column.items} />
         ))}
       </div>
     </section>

@@ -233,6 +233,7 @@
 .pr-consulting {
   margin-top: var(--edge);
   height: clamp(560px, 41vw, 780px);
+  padding-inline: var(--inset);
   color: #fff;
   background: #143f48;
   > img {
@@ -250,7 +251,7 @@
     justify-content: center;
     width: min(47%, 760px);
     height: 100%;
-    padding: 84px 0 24px clamp(28px, 5vw, 84px);
+    padding: 84px 0 24px;
   }
   h1 {
     font-size: clamp(38px, 4vw, 70px);
@@ -371,12 +372,12 @@
 
 .pr-guide {
   margin-top: var(--space);
-  padding: clamp(28px, 5vw, 84px) clamp(24px, 5vw, 84px) clamp(32px, 4vw, 64px);
+  padding: var(--pad) var(--inset);
   background: var(--sand);
   header {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 28px clamp(32px, 6vw, 110px);
+    grid-template-columns: var(--columns);
+    gap: 28px var(--columns-gap);
   }
   ul {
     display: grid;
@@ -409,7 +410,7 @@
 }
 .pr-compare-head {
   max-width: 940px;
-  margin-bottom: clamp(28px, 3vw, 48px);
+  margin-bottom: var(--lead);
   p {
     margin-top: 16px;
     color: var(--ink-soft);
@@ -501,7 +502,6 @@
     > div {
       width: auto;
       max-width: 640px;
-      padding-right: 28px;
     }
   }
   .pr-therapists > li {
@@ -584,7 +584,7 @@
     }
   }
   .pr-consulting > div {
-    padding: 84px 22px 28px;
+    padding: 84px 0 28px;
   }
   .pr-instant {
     grid-template-columns: 104px minmax(0, 1fr);
