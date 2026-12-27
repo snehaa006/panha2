@@ -1,12 +1,11 @@
 import { lazy, Suspense } from 'react'
-import { createBrowserRouter, RouterProvider } from 'react-router'
+import { createBrowserRouter, Outlet, RouterProvider } from 'react-router'
 import RootLayout from '@/components/layout/RootLayout'
-import { HomeDesign } from '@/design'
+import { BuddiesDesign, HomeDesign, TherapistsDesign } from '@/design'
 
 const AboutPage = lazy(() => import('@/pages/AboutPage'))
 const AchievementsPage = lazy(() => import('@/pages/AchievementsPage'))
 const BlogPage = lazy(() => import('@/pages/BlogPage'))
-const BuddiesPage = lazy(() => import('@/pages/BuddiesPage'))
 const BusinessOfferingsPage = lazy(() => import('@/pages/BusinessOfferingsPage'))
 const CityPage = lazy(() => import('@/pages/CityPage'))
 const ContactPage = lazy(() => import('@/pages/ContactPage'))
@@ -20,19 +19,22 @@ const PrivacyPage = lazy(() => import('@/pages/PrivacyPage'))
 const SlugPage = lazy(() => import('@/pages/SlugPage'))
 const TeamPage = lazy(() => import('@/pages/TeamPage'))
 const TermsPage = lazy(() => import('@/pages/TermsPage'))
-const TherapistPage = lazy(() => import('@/pages/TherapistPage'))
 const VideoPage = lazy(() => import('@/pages/VideoPage'))
 const VideosPage = lazy(() => import('@/pages/VideosPage'))
 
 const router = createBrowserRouter([
-  // The home page brings its own header and footer.
+  // These pages come in the site's own design and bring their own header and footer.
   {
-    index: true,
     element: (
       <Suspense>
-        <HomeDesign />
+        <Outlet />
       </Suspense>
     ),
+    children: [
+      { index: true, element: <HomeDesign /> },
+      { path: 'buddies', element: <BuddiesDesign /> },
+      { path: 'therapist', element: <TherapistsDesign /> },
+    ],
   },
   {
     element: <RootLayout />,
@@ -43,14 +45,12 @@ const router = createBrowserRouter([
       { path: 'about/facts', element: <FactsPage /> },
       { path: 'achievements', element: <AchievementsPage /> },
       { path: 'blog', element: <BlogPage /> },
-      { path: 'buddies', element: <BuddiesPage /> },
       { path: 'business-offerings', element: <BusinessOfferingsPage /> },
       { path: 'contact-us', element: <ContactPage /> },
       { path: 'faq', element: <FaqPage /> },
       { path: 'privacy-policy', element: <PrivacyPage /> },
       { path: 'team', element: <TeamPage /> },
       { path: 'terms-and-conditions', element: <TermsPage /> },
-      { path: 'therapist', element: <TherapistPage /> },
       { path: 'for-organizations', element: <OrganizationsPage /> },
       { path: 'videos', element: <VideosPage /> },
       // Dynamic routes, all resolved from src/data

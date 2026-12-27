@@ -3,14 +3,16 @@ import type { Question } from '@/profile/content'
 
 interface QuestionsProps {
   copy: { title: string; text?: string; items: Question[] }
+  /** Anchor for links to this section. */
+  id?: string
   /** The open question, when the page needs to open one itself. */
   open?: string
   onOpenChange?: (question: string) => void
 }
 
-export default function Questions({ copy, open, onOpenChange }: QuestionsProps) {
+export default function Questions({ copy, id, open, onOpenChange }: QuestionsProps) {
   return (
-    <section id="therapy-faq" className="pr-section pr-wrap pr-split pr-questions">
+    <section id={id} className="pr-section pr-wrap pr-split pr-questions">
       <header>
         <h2>{copy.title}</h2>
         {copy.text && <p>{copy.text}</p>}

@@ -143,7 +143,7 @@ export default function TherapistProfile({ profile }: { profile: Therapist }) {
         </ul>
       </section>
 
-      <Questions copy={copy.faq} open={openQuestion} onOpenChange={setOpenQuestion} />
+      <Questions id="therapy-faq" copy={copy.faq} open={openQuestion} onOpenChange={setOpenQuestion} />
 
       <section className="pr-section pr-wrap pr-split">
         <header>

@@ -23,8 +23,9 @@ Add an entry to a data file and its page exists. New topic pages also need a tit
 
 ## Where things are
 
-- `src/professional` holds the design: home page, buddy and therapist pages, artwork and styles.
-- `src/shared/content.ts` holds the words of the home page, `src/profile/content.ts` those of the profiles.
+- `src/professional` holds the design: home page, lists, buddy and therapist profiles, artwork and styles.
+- `src/shared/content.ts` holds the words of the home page, `src/directory/content.ts` those of the lists and `src/profile/content.ts` those of the profiles.
+- `public/media-avatars/small` holds 560 px portraits for the lists, named after the slug. Without one, the list shows the original photo.
 - `src/data` holds buddies, therapists, support topics and videos.
 - `/classic` keeps the previous home page.
 

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useMotionValueEvent, useScroll } from 'framer-motion'
 import { Menu } from 'lucide-react'
+import { useLocation } from 'react-router'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
 import logo from '@/shared/images/logo.svg'
@@ -13,6 +14,9 @@ interface HeaderProps {
 }
 
 export default function Header({ current = 'Home' }: HeaderProps) {
+  const { pathname } = useLocation()
+  const getAriaCurrent = (link: (typeof nav)[number]) =>
+    link.label === current ? (link.href.endsWith(pathname) ? 'page' : true) : undefined
   const { scrollY } = useScroll()
   const [isTucked, setIsTucked] = useState(false)
 
@@ -30,11 +34,7 @@ export default function Header({ current = 'Home' }: HeaderProps) {
       </SiteLink>
       <nav aria-label="Main" className="pr-nav">
         {nav.map((link) => (
-          <SiteLink
-            key={link.label}
-            href={link.href}
-            aria-current={link.label === current ? (current === 'Home' ? 'page' : true) : undefined}
-          >
+          <SiteLink key={link.label} href={link.href} aria-current={getAriaCurrent(link)}>
             {link.label}
           </SiteLink>
         ))}

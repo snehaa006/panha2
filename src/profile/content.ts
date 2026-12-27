@@ -53,12 +53,13 @@ const defaultTopics = [
 ]
 
 /** Bios are typed by the buddies themselves; this evens out stray quotes, commas and spaces. */
-const tidyBio = (bio: string) =>
+export const tidyBio = (bio: string) =>
   bio
     .replace(/["'“”‘’«»„]/g, '')
     .replace(/\s*;\s*/g, ', ')
     .replace(/,\s*,+/g, ', ')
     .replace(/,\s*\./g, '.')
+    .replace(/::+/g, ':')
     .replace(/\.([a-zA-Z])/g, '. $1')
     .replace(/\s+/g, ' ')
     .trim()
@@ -128,6 +129,10 @@ export function getBuddyCopy(profile: BuddyProfile) {
 export type BuddyCopy = ReturnType<typeof getBuddyCopy>
 
 // ---------- Therapists ----------
+
+/** Some counts already carry the word, such as "1500+ Sessions". */
+export const getSessionCount = (therapist: TherapistProfile, word: string) =>
+  therapist.sessionsCount.includes(word) ? therapist.sessionsCount : `${therapist.sessionsCount} ${word}`
 
 /** Maps words found in a therapist's specialties to the concerns shown under "Recommended For". */
 const concernRules: { label: string; keywords: string[] }[] = [
